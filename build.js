@@ -23,7 +23,9 @@ const NAV_CURRENT = {
   'get-started.html': 'Get Started',
   'benchmarks.html': 'Benchmarks',
   'architecture.html': 'Architecture',
-  'in-the-news.html': 'In the News'
+  'in-the-news.html': 'In the News',
+  'product.html': 'Product',
+  'about.html': 'About'
 };
 // Links in shared/ are written as  @root/<path from the site root>  and resolved per page depth (docs/sdks/x.html -> ../../).
 function forPage(file, name, text) {
@@ -100,7 +102,10 @@ function familyHtml(F) {
     const cards = tops.filter((e) => e.placement !== 'base_band');
     let body;
     if (cards.length === 1 && cards[0].hide_title) {
-      body = `<div class="fam-body"><div class="fam-line">\n            <div class="fam-blk fam-hw">\n${kids(cards[0]).map((c) => '              ' + tile(c, cards[0])).join('\n')}\n            </div>\n          </div></div>`;
+      const hwGroups = new Map();
+      kids(cards[0]).forEach((c) => { const g = c.group || c.name; if (!hwGroups.has(g)) hwGroups.set(g, []); hwGroups.get(g).push(c); });
+      const hwSecs = [...hwGroups].map(([label, list]) => `              <div class="fam-sec"><div class="fam-grp">${esc(label)}</div><div class="fam-tiles">${list.map((c) => tile(c, cards[0])).join('')}</div></div>`);
+      body = `<div class="fam-body"><div class="fam-line">\n            <div class="fam-blk fam-hw">\n${hwSecs.join('\n')}\n            </div>\n          </div></div>`;
     } else {
       body = `<div class="fam-body">\n            <div class="fam-line">\n${cards.map(card).join('\n').replace(/^/gm, '              ')}\n            </div>\n`
         + bands.map((b) => `            <a class="fam-band" href="${b.href}"${ext(b.href)}>${esc(b.name)}</a>\n`).join('') + '          </div>';

@@ -22,7 +22,7 @@
 <script src="assets/js/support.js"></script>
 </head>
 <body>
-<x-dc>
+  <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,10 +201,59 @@
     <div class="iq-nav__links">
       <a class="iq-nav__link--current" href="index.html" aria-current="page">Home</a>
       <a class="iq-nav__link" href="get-started.html">Get Started</a>
-      <a class="iq-nav__link" href="docs/index.html">Docs</a>
-      <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
-      <a class="iq-nav__link" href="architecture.html">Architecture</a>
-      <a class="iq-nav__link" href="in-the-news.html">In the News</a>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="docs/index.html">Docs</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="docs/index.html"><b>Starting Guides</b><span>Power on, flash, connect</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/index.html"><b>Overview</b></a><a href="docs/starting-guides/q911-quick-start.html"><b>Q911 Quick Start</b></a><a href="docs/starting-guides/q911-image-flashing.html"><b>Q911 Image Flashing</b></a><a href="docs/starting-guides/windows-flashing.html"><b>Windows Flashing</b></a><a href="docs/starting-guides/qualcomm-ota.html"><b>Qualcomm OTA</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/avl/vendor-list.html"><b>AVL</b><span>Approved cameras and vendors</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/avl/vendor-list.html"><b>Approved Vendor List</b></a><a href="docs/avl/gmsl-camera.html"><b>GMSL Camera</b></a><a href="docs/avl/mipi-camera.html"><b>MIPI Camera</b></a><a href="docs/avl/camera-adapter-boards.html"><b>Camera Adapter Boards</b></a><a href="docs/avl/embedded-peripheral.html"><b>Embedded Peripheral Modules</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/applications/overview.html"><b>Applications</b><span>Ready-to-run demos</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/applications/overview.html"><b>Overview</b></a><a href="docs/applications/iqs-launcher.html"><b>iqs-launcher</b></a><a href="docs/applications/iqs-vlm.html"><b>iQS-VLM</b></a><a href="docs/applications/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/applications/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/applications/yolov10n.html"><b>YOLOv10n</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/model-deploy/overview.html"><b>Model Deploy</b><span>Bring your own model</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/model-deploy/overview.html"><b>Overview</b></a><a href="docs/model-deploy/yolo26.html"><b>YOLO26</b></a><a href="docs/model-deploy/iq-foundry-model-selection.html"><b>iQ-Foundry Model Selection</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/sdks/overview.html"><b>SDKs</b><span>GenieX, QVADK, Streampipe</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/sdks/overview.html"><b>Overview</b></a><a href="docs/sdks/iqs-vlm-open-webui.html"><b>iQS-VLM Open WebUI</b></a><a href="docs/sdks/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/sdks/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/sdks/geniex.html"><b>GenieX</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/benchmarks/overview.html"><b>Benchmarks</b><span>Measured results</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/benchmarks/overview.html"><b>Overview</b></a><a href="docs/benchmarks/multi-stream.html"><b>IQ-9075 Multi-stream Inference</b></a><a href="docs/benchmarks/multistream-scaling.html"><b>IQ-9075 Multi-stream Scaling</b></a><a href="docs/benchmarks/perception.html"><b>IQ-9075 Perception AI</b></a><a href="docs/benchmarks/iq-foundry-models.html"><b>IQ-9075 iQ-Foundry Models</b></a><a href="docs/benchmarks/iq-8275-streampipe.html"><b>IQ-8275 Streampipe Inference</b></a></div></div></div>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="product.html">Product</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="product.html#hardware-iq9"><b>IQ9</b><span>IQ-9075 · 100 TOPS</span></a>
+      <a href="product.html#hardware-iq8"><b>IQ8</b><span>IQ-8275 · 40 TOPS</span></a>
+      <a href="product.html#hardware-iqx"><b>IQ-X</b><span>12-core · 45 TOPS</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="benchmarks.html#compare"><b>Different platforms</b><span>Same test, boards side by side</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="benchmarks.html#compare-q911"><b>IQ-9075 vs Jetson AGX Orin</b></a><a href="benchmarks.html#compare-q8275"><b>IQ-8275 vs Jetson Orin NX</b></a></div></div></div>
+      <a href="benchmarks.html#more"><b>Different models</b><span>Six AI models compared</span></a>
+      <a href="benchmarks.html#limits"><b>Multi-stream</b><span>How many streams one board runs</span></a>
+      <a href="benchmarks.html#choose"><b>iQ-Foundry models</b><span>What INT8 gains and costs</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="architecture.html">Architecture</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Seven layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
+      <a href="architecture.html#bsp-qli"><b>BSP &amp; QLI releases</b><span>Kernel, Yocto and QLI versions</span></a>
+      <a href="architecture.html#repos"><b>Related repositories</b><span>One repository per layer</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="in-the-news.html">In the News</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="in-the-news.html#deployments"><b>Deployments</b><span>Real-world projects</span></a>
+      <a href="in-the-news.html#events"><b>Events &amp; Media</b><span>Exhibitions and press</span></a>
+      <a href="in-the-news.html#partners"><b>Reviews &amp; Partners</b><span>Case studies</span></a>
+      <a href="in-the-news.html#workshops"><b>Workshops</b><span>Hands-on sessions</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="about.html">About</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="about.html#mission"><b>What we build</b><span>Mission and principles</span></a>
+      <a href="about.html#who"><b>Who is behind it</b><span>Innodisk and Qualcomm</span></a>
+      <a href="about.html#team"><b>The team</b><span>Who builds iQ-Studio</span></a>
+        </div></div>
+      </div>
     </div>
     <div class="iq-nav__actions">
     <span class="gs-search iq-search">
@@ -240,7 +289,8 @@
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
       </sc-if>
     </span>
-    <a href="https://github.com/InnoIPA/iQ-Studio" aria-label="GitHub" class="iq-roundbtn iq-roundbtn--github">
+    <a class="iq-nav__contact" href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener">Contact us</a>
+    <a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener" aria-label="GitHub" class="iq-roundbtn iq-roundbtn--github">
       <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 1.5A10.5 10.5 0 0 0 8.7 22c.5.1.7-.2.7-.5v-1.7c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1-2.8-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7.7.7 1 1.7 1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5Z"></path></svg>
     </a>
     </div>
@@ -251,12 +301,19 @@
       <a href="index.html">Home</a>
       <a href="get-started.html">Get Started</a>
       <a href="docs/index.html">Docs</a>
+      <a href="product.html">Product</a>
       <a href="benchmarks.html">Benchmarks</a>
       <a href="architecture.html">Architecture</a>
       <a href="in-the-news.html">In the News</a>
-      <a href="https://github.com/InnoIPA/iQ-Studio">GitHub ↗</a>
+      <a href="about.html">About</a>
+      <a href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener">Contact us ↗</a>
+      <a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </sc-if>
+  <a class="iq-contact" href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener" aria-label="Contact us">
+    <span class="iq-contact__ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1Z"></path><path d="M8 10h8M8 13h5"></path></svg></span>
+    <span class="iq-contact__txt"><span>Contact us</span></span>
+  </a>
   </div>
   <!-- @end:nav -->
 
@@ -295,7 +352,7 @@
             <span key="{{ rotKey }}" class="rwd-rotrow" style="display:flex; align-items:center; gap:16px; animation:hrIn .6s cubic-bezier(.16,1,.3,1) both">
               <span class="rwd-rotwant" style="font-size:19px; font-weight:500; letter-spacing:-.015em; transition:color 1s ease; color:{{ kicker }}">{{ rotWant }}</span>
               <span class="rwd-rotarrow" style="font-size:17px; color:{{ kicker }}; animation:hrArrow 1.8s ease-in-out infinite">→</span>
-              <a href="{{ rotHref }}" class="rwd-rotlink" style="display:inline-flex; align-items:center; gap:10px; padding:8px 16px; border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:14px; font-weight:500; background:rgba(255,255,255,.14); border:1px solid rgba(200,225,255,.4); color:{{ ghostFg }}; backdrop-filter:blur(6px); transition:background .25s ease, transform .25s ease" style-hover="background:rgba(255,255,255,.24); transform:translateY(-1px)">
+              <a href="{{ rotHref }}" target="_blank" rel="noopener" class="rwd-rotlink" style="display:inline-flex; align-items:center; gap:10px; padding:8px 16px; border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:14px; font-weight:500; background:rgba(255,255,255,.14); border:1px solid rgba(200,225,255,.4); color:{{ ghostFg }}; backdrop-filter:blur(6px); transition:background .25s ease, transform .25s ease" style-hover="background:rgba(255,255,255,.24); transform:translateY(-1px)">
                 <span style="padding:2px 7px; border-radius:5px; background:color-mix(in srgb, var(--acSoft) 30%, transparent); font-size:10.5px; letter-spacing:.1em">{{ rotTag }}</span>
                 {{ rotRepo }}
                 <span style="opacity:.8">↗</span>
@@ -816,10 +873,10 @@
           <span class="fam-lbl">HARDWARE</span>
           <div class="fam-body"><div class="fam-line">
             <div class="fam-blk fam-hw">
-              <a class="fam-tile live" href="https://www.innodisk.com/cht/products/computing/qualcomm-solution/exmp-q911" target="_blank" rel="noopener">IQ9 · EXEC-Q911 · IQ-9075</a>
-              <span class="fam-tile">IQ8 · EXEC-Q801 · IQ-8275</span>
-              <span class="fam-tile plan">IQ10</span>
-              <span class="fam-tile plan">IQ-X · APEX-A300 · EXDU-QX11</span>
+              <div class="fam-sec"><div class="fam-grp">IQ9 · IQ-9075</div><div class="fam-tiles"><a class="fam-tile live" href="https://www.innodisk.com/en/products/computing/qualcomm-solution/exmp-q911" target="_blank" rel="noopener">EXMP-Q911</a><a class="fam-tile live" href="https://www.innodisk.com/en/products/computing/qualcomm-solution/exec-q911" target="_blank" rel="noopener">EXEC-Q911</a><a class="fam-tile live" href="https://www.innodisk.com/en/edge-ai-systems/qualcomm-solution/apex-a100" target="_blank" rel="noopener">APEX-A100</a><span class="fam-tile plan">APEX-A200</span></div></div>
+              <div class="fam-sec"><div class="fam-grp">IQ8 · IQ-8275</div><div class="fam-tiles"><span class="fam-tile plan">EXMP-Q801</span><span class="fam-tile plan">EXEC-Q801</span><span class="fam-tile plan">APEX-A100</span></div></div>
+              <div class="fam-sec"><div class="fam-grp">IQ10</div><div class="fam-tiles"><span class="fam-tile plan">IQ10</span></div></div>
+              <div class="fam-sec"><div class="fam-grp">IQ-X</div><div class="fam-tiles"><span class="fam-tile plan">APEX-A300</span></div></div>
             </div>
           </div></div>
         </div>
@@ -843,29 +900,30 @@
         <span style="font-size:19px; line-height:1.6; letter-spacing:-.01em">Run it on your desk today, ship it inside your product tomorrow — <span style="transition:color 1s ease; color:{{ fgMuted }}">no porting, no rebuild, one Qualcomm SoC underneath.</span></span>
         <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; font-family:'JetBrains Mono',monospace">
           <span style="font-size:10px; letter-spacing:.18em; text-transform:uppercase; transition:color 1s ease; color:{{ fgMuted }}">Runs on</span>
-          <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; transition:border-color 1s ease; border:1px solid rgba(61,220,151,.4)"><span style="width:6px; height:6px; border-radius:50%; background:#3ddc97; box-shadow:0 0 6px #3ddc97"></span>EXEC-Q911</span>
           <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; transition:border-color 1s ease; border:1px solid rgba(61,220,151,.4)"><span style="width:6px; height:6px; border-radius:50%; background:#3ddc97; box-shadow:0 0 6px #3ddc97"></span>EXMP-Q911</span>
-          <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; opacity:.55; transition:border-color 1s ease, color 1s ease; border:1px dashed {{ line }}; color:{{ fgMuted }}">APEX-A100 · soon</span>
-          <a class="iq-btn" href="get-started.html" style="align-self:auto; font-family:'Manrope',system-ui,sans-serif; letter-spacing:0; text-transform:none">Full hardware specs <span aria-hidden="true">→</span></a>
+          <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; transition:border-color 1s ease; border:1px solid rgba(61,220,151,.4)"><span style="width:6px; height:6px; border-radius:50%; background:#3ddc97; box-shadow:0 0 6px #3ddc97"></span>EXEC-Q911</span>
+          <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; transition:border-color 1s ease; border:1px solid rgba(61,220,151,.4)"><span style="width:6px; height:6px; border-radius:50%; background:#3ddc97; box-shadow:0 0 6px #3ddc97"></span>APEX-A100</span>
+          <span style="display:inline-flex; align-items:center; gap:9px; padding:10px 16px; border-radius:6px; font-size:12px; opacity:.55; transition:border-color 1s ease, color 1s ease; border:1px dashed {{ line }}; color:{{ fgMuted }}">APEX-A200 · soon</span>
+          <a class="iq-btn" href="product.html" style="align-self:auto; font-family:'Manrope',system-ui,sans-serif; letter-spacing:0; text-transform:none">Full hardware specs <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <div class="rwd-ctaband" style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-top:52px; padding:40px; border-radius:4px; background:linear-gradient(120deg,#0a1c48,var(--acBg) 70%,#5fa0ff); color:#fff">
         <div style="display:flex; flex-direction:column; gap:8px">
           <span style="font-size:26px; font-weight:600; letter-spacing:-.025em">Point the launcher at your board.</span>
-          <span style="font-size:13.5px; color:rgba(255,255,255,.86)">First demo running in about ten minutes — no cloud, no chip-level code.</span>
+          <span style="font-size:13.5px; color:rgba(255,255,255,.86)">First demo running in about ten minutes — no cloud, no coding.</span>
         </div>
-        <span style="flex:none; display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border-radius:5px; background:#fff; color:#0c1220; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; box-shadow:0 1px 0 rgba(8,20,60,.25)">Get Started<span style="opacity:.6">→</span></span>
+        <a href="get-started.html" style="flex:none; text-decoration:none; display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border-radius:5px; background:#fff; color:#0c1220; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; box-shadow:0 1px 0 rgba(8,20,60,.25)">Get Started<span style="opacity:.6">→</span></a>
       </div>
     </div>
   </section>
 
 
-  <footer class="rwd-footer" style="display:flex; align-items:center; gap:36px; padding:60px 56px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; position:relative; z-index:1; transition:background 1s ease, color 1s ease, border-color 1s ease; background:{{ bg }}; color:{{ fgMuted }}; border-top:1px solid {{ line }}">
+  <footer class="rwd-footer" style="display:flex; align-items:center; gap:36px; padding:40px 56px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; position:relative; z-index:1; transition:background 1s ease, color 1s ease, border-color 1s ease; background:{{ bg }}; color:{{ fgMuted }}; border-top:1px solid {{ line }}">
     <span style="display:flex; align-items:center; gap:14px">
       
       © 2026 Innodisk Corporation · iQ-Studio</span>
     <div class="rwd-footlinks" style="display:flex; gap:22px; margin-left:auto">
-      <a href="index.html" style="letter-spacing:.1em">Home</a><a href="get-started.html" style="letter-spacing:.1em">Get Started</a><a href="docs/index.html" style="letter-spacing:.1em">Docs</a><a href="benchmarks.html" style="letter-spacing:.1em">Benchmarks</a><a href="architecture.html" style="letter-spacing:.1em">Architecture</a><a href="in-the-news.html" style="letter-spacing:.1em">In the News</a><a href="https://github.com/InnoIPA/iQ-Studio" style="letter-spacing:.1em">GitHub</a>
+      <a href="index.html" style="letter-spacing:.1em">Home</a><a href="get-started.html" style="letter-spacing:.1em">Get Started</a><a href="docs/index.html" style="letter-spacing:.1em">Docs</a><a href="product.html" style="letter-spacing:.1em">Product</a><a href="benchmarks.html" style="letter-spacing:.1em">Benchmarks</a><a href="architecture.html" style="letter-spacing:.1em">Architecture</a><a href="in-the-news.html" style="letter-spacing:.1em">In the News</a><a href="about.html" style="letter-spacing:.1em">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener" style="letter-spacing:.1em">GitHub</a>
     </div>
   </footer>
 </div>
@@ -1083,7 +1141,7 @@ class Component extends DCLogic {
     const ROT = [
       { want: 'I want the BSP baseline', tag: 'BSP', repo: 'InnoIPA/meta-iQ__manifest', href: 'https://github.com/InnoIPA/meta-iQ__manifest' },
       { want: 'I want camera drivers', tag: 'CAM', repo: 'InnoIPA/iQ-Cam__manifest', href: 'https://github.com/InnoIPA/iQ-Cam__manifest' },
-      { want: 'I want an Ubuntu image', tag: 'OS', repo: 'InnoIPA/iQ-ubuntu__manifest', href: 'https://github.com/InnoIPA/iQ-ubuntu__manifest' },
+      { want: 'I want an Ubuntu image', tag: 'OS', repo: 'InnoIPA/meta-iQ__manifest/recipes-ubuntu', href: 'https://github.com/InnoIPA/meta-iQ__manifest/tree/main/recipes-ubuntu' },
       { want: 'I want to deploy my own model', tag: 'MDL', repo: 'InnoIPA/iQ-Foundry', href: 'https://github.com/InnoIPA/iQ-Foundry' }
     ];
     const ri = (this.state.rot || 0) % 4;

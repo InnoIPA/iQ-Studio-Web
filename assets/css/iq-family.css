@@ -72,7 +72,8 @@ a.fam-ttl[target]::after { content: "↗" }
 /* groups of tiles inside a block */
 .fam-secs { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px }
 .fam-sec { display: flex; align-items: center; gap: 12px; min-width: 0; max-width: 100% }
-.fam-grp { flex: none; white-space: nowrap; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--core-fg-muted) }
+.fam-grp { flex: none; white-space: nowrap; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: color-mix(in srgb, var(--core-fg-muted) 55%, var(--core-fg, #fff)) }
+.fam-blk:not(.inline) .fam-grp { min-width: 84px }
 
 /* tiles: links get an arrow and lift on hover; plain tiles are flat; planned tiles are dashed and say so */
 .fam-tiles { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0 }
@@ -95,15 +96,17 @@ a.fam-band::after { content: "↗"; margin-left: 8px; opacity: .6 }
 a.fam-band:hover { color: var(--qc); box-shadow: 0 6px 16px color-mix(in srgb, var(--qc) 28%, transparent); transform: translateY(-1px) }
 
 /* hardware layer drawn as a chip package with pins */
-.fam-hw { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 6px }
+.fam-hw { position: relative; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px 36px; padding: 12px 16px }
 .fam-hw::before, .fam-hw::after { content: ""; position: absolute; left: 18px; right: 18px; height: 5px; background: repeating-linear-gradient(90deg, var(--core-fg-muted) 0 2px, transparent 2px 10px); opacity: .55; pointer-events: none }
 .fam-hw::before { top: -6px }
 .fam-hw::after { bottom: -6px }
 .fam-hw .fam-tile { min-height: 28px }
+.fam-hw .fam-sec { flex-direction: column; align-items: flex-start; gap: 8px }
+.fam-hw .fam-grp { min-width: 0 }
 /* title and tiles on one line (SDKs) */
 .fam-blk.inline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px }
 .fam-blk.inline .fam-secs { margin-top: 0 }
-@media (min-width: 1600px) { .fam-hw { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
+
 
 /* scroll-in: animate the row's children so the spine and flow lines stay put */
 @supports (animation-timeline: view()) {
@@ -127,5 +130,5 @@ a.fam-band:hover { color: var(--qc); box-shadow: 0 6px 16px color-mix(in srgb, v
   .fam-lbl::before { display: none }
   .fam-line { flex-direction: column }
   .fam-blk { flex-basis: auto !important }
-  .fam-hw { grid-template-columns: 1fr }
+  .fam-hw { flex-direction: column }
 }

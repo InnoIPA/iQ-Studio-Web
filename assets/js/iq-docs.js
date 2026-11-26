@@ -146,8 +146,20 @@ window.IQ_DOCS = (function () {
       tocDash: (40.8 * (1 - st.prog)).toFixed(1)
     }, IQ_THEME.controls(c, name), {
       sideGroups: SIDE.map(function (g) {
+        // Collapsed by default unless the group holds the current page; user toggles override.
+        var hasActive = g.pages.some(function (pg) { return pg[0] === ACTIVE; });
+        var ov = (st.sideCol || {})[g.name];
+        var open = ov === undefined ? hasActive : ov;
         return {
           name: g.name,
+          toggle: function () {
+            var next = Object.assign({}, c.state.sideCol || {});
+            next[g.name] = !open;
+            c.setState({ sideCol: next });
+          },
+          listDisplay: open ? 'flex' : 'none',
+          chev: open ? 'rotate(90deg)' : 'rotate(0deg)',
+          ariaExp: open ? 'true' : 'false',
           pages: g.pages.map(function (pg) {
             var p = pg[0], href = pg[1];
             var soon = href === '#';

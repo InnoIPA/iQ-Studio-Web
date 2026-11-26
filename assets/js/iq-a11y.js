@@ -59,6 +59,8 @@
     if (!el || !el.getAttribute || el.getAttribute('role') !== 'button') return;
     var tag = el.tagName;
     if (tag === 'A' || tag === 'BUTTON' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.defaultPrevented || e.__iqKey) return; // already handled (guards against a duplicate listener firing the click twice)
+    e.__iqKey = true;
     e.preventDefault();
     el.click();
   });
