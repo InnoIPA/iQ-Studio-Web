@@ -1,51 +1,69 @@
 # iQ-Studio
 
-**Show Performance, Spark Imagination.**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/iQ-badge-white-studio.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo/iQ-badge-ink-studio.svg">
+    <img src="assets/logo/iQ-badge-ink-studio.svg" alt="iQ STUDIO" width="150">
+  </picture>
+</p>
+
+<h3 align="center"><em>Show Performance, Spark Imagination.</em></h3>
+
+<p align="center">
+  <strong>It helps users quickly understand, explore, and prototype ideas by showcasing the platform's performance and capabilities—inspiring innovation through hands-on experience.</strong>
+</p>
+
+---
 
 iQ-Studio is Innodisk's edge AI platform, built with Qualcomm. It puts ready-to-run applications — vision, generative AI and multi-stream video perception — directly on Innodisk Qualcomm Dragonwing hardware, so you can see them working on a real board in minutes instead of assembling a stack yourself.
 
-This repository contains the source of the iQ-Studio website and its documentation.
+This repository contains the source of the iQ-Studio website and its documentation. Every page is a self-contained HTML file: open `index.html` in your browser, no installation or build step needed.
 
-## What is iQ-Studio?
+## Home
 
-- **Ready-to-run applications.** Pick an application, run one launcher command, and watch it work on real hardware.
-- **Everything pre-integrated.** Models, pipelines and drivers come together — no model conversion, no chip-level code.
-- **Backed by Innodisk hardware.** Innodisk peripherals, starting with industrial cameras, work out of the box.
-- **Portable demos.** The same launcher tag gives the same result on any supported board.
+The landing page: what iQ-Studio is, applications running on real hardware, headline benchmark numbers, and the software stack from the Developer Hub down to the board.
 
-## What's in the documentation?
+![Home](assets/screenshots/home.png)
 
-| Section | What you'll find |
-|---|---|
-| **Starting Guides** | Power on, flash and connect to your device (Q911 Quick Start, image flashing, Windows flashing, Qualcomm OTA) |
-| **Applications** | Ready-to-run apps such as iQS-VLM, iQS-Streampipe, iQS-QVADK and YOLOv10n, plus the iQS launcher |
-| **SDKs** | GenieX, iQS-QVADK, iQS-Streampipe and iQS-VLM Open WebUI |
-| **Model Deploy** | Deploying your own models, including YOLO26 and iQ-Foundry model selection |
-| **Benchmarks** | Multi-stream, multistream scaling, perception and iQ-Foundry model results, with the test method attached |
-| **AVL** | Approved camera (MIPI and GMSL) and vendor lists |
+## Get Started
 
-Not sure where to begin? The **Get Started** page routes you to the right guide based on what you want to do.
+Pick your product and what you want to do — boot a board, verify peripherals, run a demo, deploy your own model or customize with the SDKs — and get routed to the right guide.
 
-## Viewing the site locally
+![Get Started](assets/screenshots/get-started.png)
 
-Every page is a self-contained HTML file. No installation or build step is needed:
+## Docs
 
-1. Clone or download this repository.
-2. Open `index.html` in your browser.
+The documentation hub, in six sections: **Starting Guides**, **Applications**, **SDKs**, **Model Deploy**, **Benchmarks** and **AVL**.
 
-You can also serve the folder with any static web server.
+![Docs](assets/screenshots/docs.png)
 
-## Repository layout
+## Product
 
-```
-index.html       Home page
-*.html           Other top-level pages (Get Started, Benchmarks, Architecture, In the News)
-docs/            Documentation, grouped by topic
-                 starting-guides/  avl/  applications/  model-deploy/  sdks/  benchmarks/
-assets/          Logos (logo/), styles (css/) and scripts (js/)
-shared/          Shared navigation bar and footer
-```
+The Innodisk Qualcomm Dragonwing product family (IQ-9075 and IQ-8275): COM-HPC Mini modules, starter kits and fanless edge AI boxes, with a side-by-side comparison table.
+
+![Product](assets/screenshots/product.png)
+
+## Benchmarks
+
+Numbers with their method attached: platform comparisons, perception models, multi-stream scaling and iQ-Foundry INT8 results, each linking to the full report.
+
+![Benchmarks](assets/screenshots/benchmarks.png)
+
+## Architecture
+
+The iQ-Studio software stack in seven layers, from hardware to the developer ecosystem, plus BSP / QLI release versions and the related repositories.
+
+![Architecture](assets/screenshots/architecture.png)
+
+## In the News
+
+Media coverage, customer deployments, ecosystem case studies and workshops about the platforms iQ-Studio runs on.
+
+![In the News](assets/screenshots/in-the-news.png)
 
 ## About
 
-© 2026 Innodisk Corporation. iQ-Studio runs on Innodisk Qualcomm Dragonwing platforms.
+What we are building, the roles of Innodisk and Qualcomm, and the team behind iQ-Studio.
+
+![About](assets/screenshots/about.png)
