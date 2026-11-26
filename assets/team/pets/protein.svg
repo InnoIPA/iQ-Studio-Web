@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- kettlebell -->
+  <path d="M22 44 C18 14 58 14 54 44" stroke-width="7" stroke="#2b2b2b"/>
+  <path d="M22 44 C18 16 58 16 54 44" stroke-width="3" stroke="#8fb4f2"/>
+  <circle cx="38" cy="66" r="25" fill="#8fb4f2"/>
+  <path d="M22 58 C24 50 30 46 36 45" stroke="#fff" stroke-width="3" opacity=".7"/>
+  <circle cx="30" cy="66" r="2" fill="#2b2b2b" stroke="none"/>
+  <circle cx="46" cy="66" r="2" fill="#2b2b2b" stroke="none"/>
+  <path d="M33 73 Q38 78 43 73" stroke-width="2.4"/>
+  <ellipse cx="24" cy="73" rx="4" ry="2.6" fill="#ffb0be" stroke="none"/>
+  <ellipse cx="52" cy="73" rx="4" ry="2.6" fill="#ffb0be" stroke="none"/>
+  <!-- protein shaker -->
+  <path d="M66 46 H92 L89 92 Q79 96 69 92 Z" fill="#fff"/>
+  <path d="M68 70 H91 L89 91 Q79 95 69 91 Z" fill="#ffe3b3" stroke="none"/>
+  <rect x="64" y="38" width="30" height="11" rx="4" fill="#ff7a96"/>
+  <rect x="72" y="30" width="14" height="9" rx="3" fill="#ff7a96"/>
+  <path d="M79 54 L74 63 H80 L77 72 L85 60 H79 Z" fill="#ffd24a" stroke-width="1.6"/>
+</svg>

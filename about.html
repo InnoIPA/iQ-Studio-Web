@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K52BJ2LP');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · iQ-Studio</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+<meta name="description" content="iQ-Studio is Innodisk's edge AI platform, built with Qualcomm: ready-to-run applications on Innodisk Qualcomm Dragonwing hardware.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iQ-Studio">
+<meta property="og:title" content="About · iQ-Studio">
+<meta property="og:description" content="iQ-Studio is Innodisk's edge AI platform, built with Qualcomm: ready-to-run applications on Innodisk Qualcomm Dragonwing hardware.">
+<meta property="og:url" content="https://iqstudio.innodisk.com/about.html">
+<meta property="og:image" content="https://iqstudio.innodisk.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://iqstudio.innodisk.com/assets/og-image.png">
+<script src="assets/js/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/iq-tokens.css">
+<link rel="stylesheet" href="assets/css/iq-shell.css">
+<link rel="stylesheet" href="assets/css/iq-docs.css">
+<script src="assets/js/iq-tokens.js"></script>
+<script src="assets/js/iq-theme.js"></script>
+<script src="assets/js/iq-a11y.js"></script>
+<script src="assets/js/iq-docs.js"></script>
+<script src="assets/js/docs-search.js"></script>
+<style>
+  .pg-wrap { max-width:1040px; margin:0 auto; padding:34px 48px 90px; }
+  .pg-eyebrow { display:inline-block; padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac); }
+  .pg-grad { background:linear-gradient(100deg, var(--ac), var(--acSoft) 55%, var(--ac)); background-size:200% 100%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; animation:pgSheen 7s linear infinite; }
+  @keyframes pgSheen { to { background-position:-200% 0; } }
+  .pg-sec { margin-top:56px; scroll-margin-top:96px; }
+  .pg-h2 { position:relative; margin:0; padding-top:24px; font-size:28px; font-weight:650; letter-spacing:-.025em; }
+  .pg-h2::before { content:""; position:absolute; left:0; top:-2px; width:64px; height:3px; border-radius:3px; background:linear-gradient(90deg, var(--ac), transparent); }
+  .pg-lead { margin:12px 0 0; max-width:70ch; font-size:16px; line-height:1.75; }
+  .pg-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:14px; margin-top:24px; }
+  .pg-card { display:flex; flex-direction:column; gap:10px; padding:22px; border-radius:16px; text-decoration:none; transition:border-color .3s ease, transform .3s ease; }
+  a.pg-card:hover { border-color:color-mix(in srgb, var(--ac) 45%, transparent) !important; transform:translateY(-2px); }
+  .pg-card h3 { margin:0; font-size:18px; font-weight:650; letter-spacing:-.01em; }
+  .pg-card p { margin:0; font-size:14.5px; line-height:1.7; }
+  .pg-tag { align-self:flex-start; padding:3px 10px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; border:1px solid color-mix(in srgb, var(--ac) 45%, transparent); color:var(--ac); }
+  .pg-tag--soon { border-style:dashed; opacity:.7; }
+  @media (max-width: 700px) { .pg-wrap { padding:24px 18px 70px; } }
+  .pg-role { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+  .pg-who { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); margin-top:24px; border-radius:20px; overflow:hidden; }
+  .pg-who__col { display:flex; flex-direction:column; gap:10px; padding:30px 32px 32px; }
+  .pg-who__logo { display:flex; align-items:center; height:34px; margin-bottom:10px; }
+  .pg-who__logo img { display:block; width:63px !important; height:auto !important; max-width:none !important; }
+  .pg-who__logo--qc img { width:89px !important; }
+  [data-iq-theme="light"] .pg-who__logo--qc { align-self:flex-start; height:34px; padding:0 12px; border-radius:8px; background:#141a33; }
+  .pg-who__col h3 { margin:0; font-size:19px; font-weight:650; letter-spacing:-.015em; }
+  .pg-who__col p { margin:0; font-size:15px; line-height:1.75; max-width:46ch; }
+  @media (max-width: 700px) { .pg-who { grid-template-columns:1fr; } .pg-who__col + .pg-who__col { border-left:0 !important; border-top:1px solid var(--core-line); } }
+  .pg-split__tag { padding:4px 12px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:#e0453a; background:color-mix(in srgb, #e0453a 12%, transparent); border:1px solid color-mix(in srgb, #e0453a 40%, transparent); }
+  .pg-split__tag--sw { color:var(--ac); background:color-mix(in srgb, var(--ac) 12%, transparent); border-color:color-mix(in srgb, var(--ac) 40%, transparent); }
+  .pg-split__foot { margin:20px 4px 0; max-width:72ch; font-size:15.5px; line-height:1.75; }
+  .pg-hs { position:relative; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:22px; margin-top:26px; }
+  .pg-hs__card { display:flex; flex-direction:column; overflow:hidden; border-radius:22px; transition:border-color .3s ease, transform .3s ease; }
+  .pg-hs__card:hover { border-color:color-mix(in srgb, var(--ac) 40%, transparent) !important; transform:translateY(-2px); }
+  .pg-hs__plus { position:absolute; left:50%; top:112px; z-index:3; display:grid; place-items:center; width:44px; height:44px; margin-left:-22px; border-radius:50%; font-size:24px; font-weight:400; line-height:1; color:#fff; background:linear-gradient(140deg, var(--acSoft), var(--ac) 50%, var(--acBg)); box-shadow:0 8px 22px color-mix(in srgb, var(--acBg) 45%, transparent), inset 0 1px 1px rgba(255,255,255,.5); }
+  .pg-hs__vis { position:relative; box-sizing:border-box; height:224px; overflow:hidden; }
+  .pg-hs__vis--hw { background:radial-gradient(circle at 50% 55%, color-mix(in srgb, #e0453a 16%, transparent), transparent 70%), linear-gradient(180deg, color-mix(in srgb, #e0453a 6%, transparent), transparent); }
+  .pg-hs__vis--sw { display:grid; place-items:center; padding:24px; background:radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--ac) 18%, transparent), transparent 72%), linear-gradient(180deg, color-mix(in srgb, var(--ac) 7%, transparent), transparent); }
+  .pg-hs__img { position:absolute; bottom:18px; width:34%; height:72%; object-fit:contain; filter:drop-shadow(0 14px 18px rgba(10,16,40,.35)); transition:transform .5s cubic-bezier(.2,1,.3,1); }
+  .pg-hs__img--c { left:33%; z-index:2; }
+  .pg-hs__img--l { left:4%; z-index:1; transform:scale(.9); }
+  .pg-hs__img--r { right:4%; z-index:1; transform:scale(.9); }
+  .pg-hs__card:hover .pg-hs__img--c { transform:translateY(-6px) scale(1.04); }
+  .pg-hs__card:hover .pg-hs__img--l { transform:translateX(-4px) scale(.93); }
+  .pg-hs__card:hover .pg-hs__img--r { transform:translateX(4px) scale(.93); }
+  .pg-term { width:100%; max-width:340px; overflow:hidden; border-radius:14px; background:#0b1022; border:1px solid rgba(255,255,255,.1); box-shadow:0 18px 40px rgba(6,12,30,.35); font-family:'JetBrains Mono',monospace; }
+  .pg-term__bar { display:flex; align-items:center; gap:6px; padding:9px 12px; background:rgba(255,255,255,.05); font-size:10px; color:#8b94ad; }
+  .pg-term__bar i { width:8px; height:8px; border-radius:50%; background:#ff5f57; }
+  .pg-term__bar i:nth-child(2) { background:#febc2e; }
+  .pg-term__bar i:nth-child(3) { background:#28c840; }
+  .pg-term__bar span { margin-left:8px; }
+  .pg-term__body { display:flex; flex-direction:column; gap:6px; padding:14px 16px 16px; font-size:11.5px; line-height:1.5; color:#d7def2; white-space:nowrap; }
+  .pg-term__body em { font-style:normal; color:#6aa8ff; }
+  .pg-term__ok { color:#3ddc97; }
+  .pg-term__run { color:#6aa8ff; }
+  .pg-hs__body { display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:24px 28px 28px; }
+  .pg-hs__body h3 { margin:6px 0 0; font-size:20px; font-weight:650; letter-spacing:-.015em; }
+  .pg-hs__body p { margin:0; font-size:15px; line-height:1.75; }
+  .pg-chips2 { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+  .pg-chip2 { padding:5px 12px; border-radius:999px; font-size:12.5px; }
+  @media (max-width: 760px) { .pg-hs { grid-template-columns:1fr; } .pg-hs__plus { position:static; margin:-6px auto; } .pg-hs__vis { height:200px; } }
+  /* team contact sheet: grayscale portraits in square frames, blue ink doodles, caption underneath */
+  .pg-shot__frame { position:relative; width:100%; aspect-ratio:3/4; overflow:hidden; background:radial-gradient(circle at 50% 38%, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 62%), color-mix(in srgb, var(--ac) 16%, #eef0f6); border:1.5px solid #1a1a1f; border-radius:8px; }
+  .pg-shot__img { position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:cover; filter:grayscale(.45) contrast(1.05); }
+  .pg-shot__pet { position:absolute; right:3%; bottom:2%; z-index:2; width:34%; max-width:none !important; height:auto !important; pointer-events:none; transform:rotate(-4deg); transform-origin:50% 100%; filter:drop-shadow(0 3px 5px rgba(20,20,40,.14)); }
+  .pg-shot__frame.is-art { background:#f6efd8; }
+  .pg-shot__bgimg { position:absolute; left:-8%; top:-8%; z-index:0; width:116%; height:116%; object-fit:cover; filter:blur(14px) grayscale(.75) brightness(1.1) contrast(.9); }
+  .pg-shot__ini { position:absolute; inset:0; z-index:1; display:grid; place-items:center; font-size:84px; font-weight:750; letter-spacing:-.03em; color:color-mix(in srgb, var(--acBg) 78%, #101018); }
+  .pg-shot__grain { position:absolute; inset:0; z-index:3; pointer-events:none; background-image:radial-gradient(rgba(0,0,0,.34) .9px, transparent 1.2px); background-size:3px 3px; mix-blend-mode:multiply; opacity:.1; }
+  .pg-shot__ink { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .pg-ink { fill:none; stroke:var(--acBg); stroke-linecap:round; stroke-linejoin:round; }
+  .pg-ink--a { stroke-width:.9; }
+  .pg-ink--b { stroke-width:.5; opacity:.75; }
+  /* team carousel: the centre card is the active one; the others step back and fade */
+  .pg-stage { --step:min(144px, calc((100vw - 380px) / 4.4)); position:relative; margin-left:-44px; margin-right:-44px; height:470px; margin-top:26px; outline:none; touch-action:pan-y; }
+  .pg-pcard { position:absolute; left:50%; top:14px; width:246px; margin:0 0 0 -123px; display:flex; flex-direction:column; gap:12px; padding:10px 10px 15px; text-align:center; cursor:pointer; background:#fffdf8; border:1.5px solid #1a1a1f; border-radius:16px; box-shadow:0 16px 34px rgba(10,14,30,.24); transform-origin:50% 100%; transform:translateX(calc(var(--d) * var(--step))) translateY(calc(var(--ad) * 12px)) rotate(calc(var(--d) * 4.5deg + var(--tilt) * 1deg)) scale(calc(1 - var(--ad) * .09)); opacity:var(--op); filter:saturate(calc(1 - var(--ad) * .12)) brightness(calc(1 - var(--ad) * .1)); transition:transform .55s cubic-bezier(.2,1,.3,1), opacity .4s ease, filter .4s ease; }
+  .pg-pcard__cap { display:flex; flex-direction:column; align-items:center; gap:3px; }
+  .pg-pcard__name { font-size:15px; font-weight:800; letter-spacing:.03em; text-transform:uppercase; color:#17171b; }
+  .pg-pcard__role { font-style:normal; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:#6f6f78; }
+  .pg-pcard__no { position:absolute; top:7px; left:8px; z-index:4; padding:1px 6px; border-radius:4px; font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:.06em; color:#1a1a1f; background:rgba(255,253,248,.88); }
+  .pg-stage__btn { position:absolute; top:170px; z-index:30; display:grid; place-items:center; width:42px; height:42px; padding:0; border-radius:50%; cursor:pointer; color:var(--core-fg); background:var(--core-menu-bg); border:1px solid var(--core-line); box-shadow:none; transition:border-color .2s ease, color .2s ease, transform .2s ease; }
+  .pg-stage__btn:hover { color:var(--ac); border-color:var(--ac); transform:scale(1.08); }
+  .pg-stage__btn--prev { left:0; }
+  .pg-stage__btn--next { right:0; }
+  .pg-now { display:flex; flex-direction:column; align-items:center; gap:6px; margin-top:6px; text-align:center; }
+  .pg-now h3 { margin:0; font-size:22px; font-weight:650; letter-spacing:-.015em; }
+  .pg-now__role { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+  .pg-skills { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .pg-note { margin:8px 0 0; max-width:34ch; font-size:14px; line-height:1.5; font-style:italic; min-height:42px; }
+  .pg-skills--c { justify-content:center; min-height:34px; }
+  .pg-skill { padding:3px 10px; border-radius:999px; font-size:12px; }
+  @media (max-width: 900px) {
+    .pg-stage { height:520px; }
+    .pg-stage__btn { top:auto; bottom:8px; }
+    .pg-stage__btn--prev { left:50%; margin-left:-92px; }
+    .pg-stage__btn--next { left:auto; right:50%; margin-right:-92px; }
+  }
+  @media (max-width: 700px) {
+    .pg-stage { --step:21vw; height:410px; margin-left:-10px; margin-right:-10px; overflow-x:clip; }
+    .pg-pcard { width:min(168px, 40vw); margin-left:calc(min(168px, 40vw) * -.5); transform:translateX(calc(clamp(-1, var(--d), 1) * var(--step))) translateY(calc(var(--ad) * 12px)) rotate(calc(var(--d) * 4.5deg + var(--tilt) * 1deg)) scale(calc(1 - var(--ad) * .09)); opacity:calc(var(--op) * (2 - var(--ad))); }
+    .pg-stage__btn { top:auto; bottom:6px; }
+    .pg-stage__btn--prev { left:50%; margin-left:-92px; }
+    .pg-stage__btn--next { left:auto; right:50%; margin-right:-92px; }
+    .pg-shot__ini { font-size:60px; }
+  }
+  /* the docs stylesheet sets "main img { height:auto !important }" on phones: keep the card photos filling their frames */
+  .pg-shot__img, .pg-shot__bgimg { max-width:none !important; }
+  .pg-shot__img { width:100% !important; height:100% !important; }
+  .pg-hs__img { max-width:none !important; height:72% !important; }
+  /* dark theme: navy cards with light text, accent-coloured ink */
+  [data-iq-theme="dark"] .pg-pcard { background:#141a31; border-color:rgba(255,255,255,.2); box-shadow:0 16px 34px rgba(0,0,0,.55); }
+  [data-iq-theme="dark"] .pg-pcard__name { color:#eef2ff; }
+  [data-iq-theme="dark"] .pg-pcard__role { color:#9aa4c0; }
+  [data-iq-theme="dark"] .pg-pcard__no { color:#dfe6ff; background:rgba(20,26,49,.82); }
+  [data-iq-theme="dark"] .pg-shot__frame { border-color:rgba(255,255,255,.26); background:color-mix(in srgb, var(--ac) 22%, #10152b); }
+  [data-iq-theme="dark"] .pg-shot__ini { color:var(--acSoft); }
+  [data-iq-theme="dark"] .pg-ink { stroke:var(--acSoft); }
+  [data-iq-theme="dark"] .pg-shot__grain { mix-blend-mode:screen; opacity:.05; }
+</style>
+</helmet>
+
+<div data-iq-theme="{{ themeName }}" style="--ac:{{ ac }}; --acSoft:{{ acSoft }}; --acBg:{{ acBg }}; transition:--ac .8s ease, --acSoft .8s ease, --acBg .8s ease, background 1s ease, color 1s ease; min-height:100vh; background:{{ bg }}; color:{{ fg }}">
+
+  <!-- @shared:nav -->
+  <div class="iq-navwrap">
+  <div class="iq-nav">
+    <a class="iq-brand" href="index.html">
+      <img class="iq-brand__icon iq-brand__icon--dark" src="assets/logo/iQ-icon-mono-white.svg" alt="iQ">
+      <img class="iq-brand__icon iq-brand__icon--light" src="assets/logo/iQ-icon-mono-ink.svg" alt="iQ">
+      <span class="iq-brand__sep" aria-hidden="true"></span>
+      <span class="iq-brand__word">iQ STUDIO</span>
+    </a>
+    <div class="iq-nav__links">
+      <a class="iq-nav__link" href="index.html">Home</a>
+      <a class="iq-nav__link" href="get-started.html">Get Started</a>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="docs/index.html">Docs</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="docs/index.html"><b>Starting Guides</b><span>Power on, flash, connect</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/index.html"><b>Overview</b></a><a href="docs/starting-guides/q911-quick-start.html"><b>Q911 Quick Start</b></a><a href="docs/starting-guides/q911-image-flashing.html"><b>Q911 Image Flashing</b></a><a href="docs/starting-guides/windows-flashing.html"><b>Windows Flashing</b></a><a href="docs/starting-guides/qualcomm-ota.html"><b>Qualcomm OTA</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/avl/vendor-list.html"><b>AVL</b><span>Approved cameras and vendors</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/avl/vendor-list.html"><b>Approved Vendor List</b></a><a href="docs/avl/gmsl-camera.html"><b>GMSL Camera</b></a><a href="docs/avl/mipi-camera.html"><b>MIPI Camera</b></a><a href="docs/avl/camera-adapter-boards.html"><b>Camera Adapter Boards</b></a><a href="docs/avl/embedded-peripheral.html"><b>Embedded Peripheral Modules</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/applications/overview.html"><b>Applications</b><span>Ready-to-run demos</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/applications/overview.html"><b>Overview</b></a><a href="docs/applications/iqs-launcher.html"><b>iqs-launcher</b></a><a href="docs/applications/iqs-vlm.html"><b>iQS-VLM</b></a><a href="docs/applications/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/applications/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/applications/yolov10n.html"><b>YOLOv10n</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/model-deploy/overview.html"><b>Model Deploy</b><span>Bring your own model</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/model-deploy/overview.html"><b>Overview</b></a><a href="docs/model-deploy/yolo26.html"><b>YOLO26</b></a><a href="docs/model-deploy/iq-foundry-model-selection.html"><b>iQ-Foundry Model Selection</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/sdks/overview.html"><b>SDKs</b><span>GenieX, QVADK, Streampipe</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/sdks/overview.html"><b>Overview</b></a><a href="docs/sdks/iqs-vlm-open-webui.html"><b>iQS-VLM Open WebUI</b></a><a href="docs/sdks/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/sdks/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/sdks/geniex.html"><b>GenieX</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/benchmarks/overview.html"><b>Benchmarks</b><span>Measured results</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/benchmarks/overview.html"><b>Overview</b></a><a href="docs/benchmarks/multi-stream.html"><b>IQ-9075 Multi-stream Inference</b></a><a href="docs/benchmarks/multistream-scaling.html"><b>IQ-9075 Multi-stream Scaling</b></a><a href="docs/benchmarks/perception.html"><b>IQ-9075 Perception AI</b></a><a href="docs/benchmarks/iq-foundry-models.html"><b>IQ-9075 iQ-Foundry Models</b></a><a href="docs/benchmarks/iq-8275-streampipe.html"><b>IQ-8275 Streampipe Inference</b></a></div></div></div>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="product.html">Product</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="product.html#hardware-iq9"><b>IQ9</b><span>IQ-9075 · 100 TOPS</span></a>
+      <a href="product.html#hardware-iq8"><b>IQ8</b><span>IQ-8275 · 40 TOPS</span></a>
+      <a href="product.html#hardware-iqx"><b>IQ-X</b><span>12-core · 45 TOPS</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="benchmarks.html#compare"><b>Different platforms</b><span>Same test, boards side by side</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="benchmarks.html#compare-q911"><b>IQ-9075 vs Jetson AGX Orin</b></a><a href="benchmarks.html#compare-q8275"><b>IQ-8275 vs Jetson Orin NX</b></a></div></div></div>
+      <a href="benchmarks.html#more"><b>Different models</b><span>Six AI models compared</span></a>
+      <a href="benchmarks.html#limits"><b>Multi-stream</b><span>How many streams one board runs</span></a>
+      <a href="benchmarks.html#choose"><b>iQ-Foundry models</b><span>What INT8 gains and costs</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="architecture.html">Architecture</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Seven layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
+      <a href="architecture.html#bsp-qli"><b>BSP &amp; QLI releases</b><span>Kernel, Yocto and QLI versions</span></a>
+      <a href="architecture.html#repos"><b>Related repositories</b><span>One repository per layer</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link" href="in-the-news.html">In the News</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="in-the-news.html#deployments"><b>Deployments</b><span>Real-world projects</span></a>
+      <a href="in-the-news.html#events"><b>Events &amp; Media</b><span>Exhibitions and press</span></a>
+      <a href="in-the-news.html#partners"><b>Reviews &amp; Partners</b><span>Case studies</span></a>
+      <a href="in-the-news.html#workshops"><b>Workshops</b><span>Hands-on sessions</span></a>
+        </div></div>
+      </div>
+      <div class="iq-dd">
+        <a class="iq-nav__link--current" href="about.html" aria-current="page">About</a>
+        <div class="iq-dd__menu"><div class="iq-dd__panel">
+      <a href="about.html#mission"><b>What we build</b><span>Mission and principles</span></a>
+      <a href="about.html#who"><b>Who is behind it</b><span>Innodisk and Qualcomm</span></a>
+      <a href="about.html#team"><b>The team</b><span>Who builds iQ-Studio</span></a>
+        </div></div>
+      </div>
+    </div>
+    <div class="iq-nav__actions">
+    <span class="gs-search iq-search">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>
+      <span class="gs-searchlbl">Search…</span>
+      <span class="iq-search__kbd">⌘K</span>
+    </span>
+    <span class="iq-pal">
+      <span class="iq-roundbtn" onClick="{{ togglePal }}" aria-label="Accent colour">
+        <span class="iq-pal__swatch"></span>
+      </span>
+      <sc-if value="{{ palOpen }}" hint-placeholder-val="{{ false }}">
+        <div class="iq-pal__menu">
+          <span class="iq-pal__title">Primary colour</span>
+          <sc-for list="{{ pals }}" as="p" hint-placeholder-count="5">
+            <span class="iq-pal__item" onClick="{{ p.pick }}">
+              <span class="iq-pal__dot" style="background:{{ p.sw }}"></span>{{ p.name }}
+              <span class="iq-pal__tick" style="opacity:{{ p.tickOp }}">✓</span>
+            </span>
+          </sc-for>
+        </div>
+      </sc-if>
+    </span>
+    
+    <span class="iq-roundbtn iq-roundbtn--menu" onClick="{{ navToggle }}" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+    </span>
+    <span class="iq-roundbtn" onClick="{{ toggleTheme }}" aria-label="Toggle theme">
+      <sc-if value="{{ isDark }}" hint-placeholder-val="{{ true }}">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+      </sc-if>
+      <sc-if value="{{ isLight }}" hint-placeholder-val="{{ false }}">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </sc-if>
+    </span>
+    <a class="iq-nav__contact" href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener">Contact us</a>
+    <a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener" aria-label="GitHub" class="iq-roundbtn iq-roundbtn--github">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 1.5A10.5 10.5 0 0 0 8.7 22c.5.1.7-.2.7-.5v-1.7c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1-2.8-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7.7.7 1 1.7 1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5Z"></path></svg>
+    </a>
+    </div>
+  </div>
+  <sc-if value="{{ navOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="iq-mobscrim" onClick="{{ navClose }}"></div>
+    <div class="iq-mobmenu">
+      <a href="index.html">Home</a>
+      <a href="get-started.html">Get Started</a>
+      <a href="docs/index.html">Docs</a>
+      <a href="product.html">Product</a>
+      <a href="benchmarks.html">Benchmarks</a>
+      <a href="architecture.html">Architecture</a>
+      <a href="in-the-news.html">In the News</a>
+      <a href="about.html">About</a>
+      <a href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener">Contact us ↗</a>
+      <a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </sc-if>
+  <a class="iq-contact" href="https://www.innodisk.com/cht/inquiry" target="_blank" rel="noopener" aria-label="Contact us">
+    <span class="iq-contact__ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1Z"></path><path d="M8 10h8M8 13h5"></path></svg></span>
+    <span class="iq-contact__txt"><span>Contact us</span></span>
+  </a>
+  </div>
+  <!-- @end:nav -->
+
+  <main class="pg-wrap" style="animation:gsRise .6s cubic-bezier(.16,1,.3,1) both">
+
+    <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.08em; color:{{ fgMuted }}">
+      <a href="index.html">Home</a><span>/</span><span style="color:{{ fg }}">About</span>
+    </div>
+
+    <header style="max-width:760px; margin-top:22px">
+      <span class="pg-eyebrow">About iQ-Studio</span>
+      <h1 style="margin:16px 0 0; font-size:clamp(34px, 4.6vw, 52px); line-height:1.08; font-weight:700; letter-spacing:-.035em">Show Performance, <span class="pg-grad">Spark Imagination.</span></h1>
+      <p style="margin:20px 0 0; font-size:18px; line-height:1.7; color:{{ fgMuted }}">iQ-Studio is Innodisk's edge AI platform, built with Qualcomm. It puts ready-to-run vision, generative AI and multi-stream video perception applications directly on Innodisk Qualcomm Dragonwing hardware, so you can see them working on a real board in minutes instead of assembling a stack yourself.</p>
+    </header>
+
+    <section id="mission" class="pg-sec">
+      <h2 class="pg-h2" style="border-top:1px solid {{ line }}">What we are building</h2>
+      <p class="pg-lead" style="color:{{ fgMuted }}">Innodisk builds the hardware and a full software stack around it, so the board you buy runs a wide range of applications on day one.</p>
+      <div class="pg-hs">
+        <article class="pg-hs__card" style="border:1px solid {{ line }}; background:{{ panelBg }}">
+          <div class="pg-hs__vis pg-hs__vis--hw">
+            <img class="pg-hs__img pg-hs__img--l" src="https://www.innodisk.com/upload/image/2026/08-12/025724cc2af545c486c82c4ffa0601f6.png" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <img class="pg-hs__img pg-hs__img--c" src="https://www.innodisk.com/upload/image/2025/11-25/58a30d36842b4a8cb5394fbbccf388c8.png" alt="EXMP-Q911 COM-HPC Mini module" loading="lazy" referrerpolicy="no-referrer">
+            <img class="pg-hs__img pg-hs__img--r" src="https://www.innodisk.com/upload/image/2026/11-25/bfc5356c9eb4470e8a46e392c49adb64.png" alt="" loading="lazy" referrerpolicy="no-referrer">
+          </div>
+          <div class="pg-hs__body">
+            <span class="pg-split__tag">Hardware</span>
+            <h3>Industrial edge AI hardware</h3>
+            <p style="color:{{ fgMuted }}">Modules, starter kits and fanless boxes on Qualcomm Dragonwing, with camera, network, serial and CAN bus modules that work out of the box.</p>
+            <div class="pg-chips2"><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">COM-HPC Mini modules</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">Starter kits</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">Edge AI boxes</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">-40 to +85 °C</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">Supply to 2038</span></div>
+          </div>
+        </article>
+        <span class="pg-hs__plus" aria-hidden="true">+</span>
+        <article class="pg-hs__card" style="border:1px solid {{ line }}; background:{{ panelBg }}">
+          <div class="pg-hs__vis pg-hs__vis--sw">
+            <div class="pg-term" aria-hidden="true">
+              <div class="pg-term__bar"><i></i><i></i><i></i><span>iqs-launcher</span></div>
+              <div class="pg-term__body">
+                <div><em>$</em> iqs-launcher --autotag iqs-vlm-demo</div>
+                <div class="pg-term__ok">&#10003; UVC camera attached</div>
+                <div class="pg-term__ok">&#10003; Qwen3-VL-4B loaded on NPU</div>
+                <div class="pg-term__run">&#9654; streaming</div>
+              </div>
+            </div>
+          </div>
+          <div class="pg-hs__body">
+            <span class="pg-split__tag pg-split__tag--sw">Software</span>
+            <h3>Diverse applications, ready in minutes</h3>
+            <p style="color:{{ fgMuted }}">Vision, VLM and multi-stream video applications you launch with a single command. Pick one and watch it run on your board, with no model conversion or coding.</p>
+            <div class="pg-chips2"><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">iQS-VLM</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">iQS-Streampipe</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">iQS-QVADK</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">YOLOv10n</span><span class="pg-chip2" style="border:1px solid {{ line }}; color:{{ fgMuted }}">Bring your own model</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="pg-split__foot" style="color:{{ fgMuted }}"><b style="color:{{ fg }}">One vendor, one stack.</b> From the module on your desk to the model running on it, the same launcher tag gives the same result on any supported board.</p>
+    </section>
+    <section id="who" class="pg-sec">
+      <h2 class="pg-h2" style="border-top:1px solid {{ line }}">Who is behind it</h2>
+      <p class="pg-lead" style="color:{{ fgMuted }}">iQ-Studio is developed by Innodisk on Qualcomm Dragonwing processors, combining Innodisk hardware with the Qualcomm Linux foundation.</p>
+      <div class="pg-who" style="border:1px solid {{ line }}; background:{{ panelBg }}">
+        <div class="pg-who__col">
+          <div class="pg-who__logo"><img src="assets/logo/innodisk.png" alt="Innodisk" width="251" height="104"></div>
+          <h3>Hardware and software</h3>
+          <p style="color:{{ fgMuted }}">Designs the Dragonwing modules, edge AI boxes, camera modules and peripherals that iQ-Studio runs on, and builds the software stack on top.</p>
+        </div>
+        <div class="pg-who__col" style="border-left:1px solid {{ line }}">
+          <div class="pg-who__logo pg-who__logo--qc"><img src="assets/logo/qualcomm-dragonwing-white.png" alt="Qualcomm Dragonwing" width="152" height="34"></div>
+          <h3>Processors and Linux</h3>
+          <p style="color:{{ fgMuted }}">Provides the Dragonwing processors and the Qualcomm Linux foundation the platform builds on.</p>
+        </div>
+      </div>
+    </section>
+    <section id="team" class="pg-sec">
+      <h2 class="pg-h2" style="border-top:1px solid {{ line }}">The team</h2>
+      <p class="pg-lead" style="color:{{ fgMuted }}">The Innodisk engineers who build and maintain iQ-Studio.</p>
+      <div class="pg-stage" tabindex="0" aria-label="Team members">
+        <sc-for list="{{ people }}" as="m" hint-placeholder-count="5">
+          <figure class="pg-pcard" onClick="{{ m.pick }}" style="--d:{{ m.d }}; --ad:{{ m.ad }}; --tilt:{{ m.tilt }}; --op:{{ m.op }}; z-index:{{ m.z }}; pointer-events:{{ m.pe }}">
+            <div class="pg-shot__frame {{ m.fclass }}">
+              <span class="pg-pcard__no" aria-hidden="true">NO.{{ m.no }}</span>
+              <svg class="pg-shot__ink" viewBox="0 0 100 100" aria-hidden="true" style="z-index:{{ m.inkZ }}"><path class="pg-ink pg-ink--a" d="{{ m.d1 }}"></path><path class="pg-ink pg-ink--b" d="{{ m.d2 }}"></path></svg>
+              <img class="pg-shot__bgimg" src="{{ m.photo }}" alt="" aria-hidden="true" loading="lazy" style="display:{{ m.softShow }}">
+              <img class="pg-shot__img" src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy" style="display:{{ m.photoShow }}; object-position:{{ m.pos }}; object-fit:{{ m.fit }}; filter:{{ m.flt }}; transform:{{ m.zoom }}; mask-image:{{ m.mask }}; -webkit-mask-image:{{ m.mask }}">
+              <img class="pg-shot__pet" src="{{ m.pet }}" alt="" aria-hidden="true" loading="lazy" style="display:{{ m.petShow }}; width:{{ m.petW }}">
+              <span class="pg-shot__ini" aria-hidden="true" style="display:{{ m.iniShow }}">{{ m.ini }}</span>
+              <span class="pg-shot__grain" aria-hidden="true"></span>
+            </div>
+            <figcaption class="pg-pcard__cap">
+              <b class="pg-pcard__name">{{ m.name }}</b>
+              <em class="pg-pcard__role">{{ m.role }}</em>
+            </figcaption>
+          </figure>
+        </sc-for>
+        <button type="button" class="pg-stage__btn pg-stage__btn--prev" onClick="{{ tmPrev }}" aria-label="Previous member"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"></path></svg></button>
+        <button type="button" class="pg-stage__btn pg-stage__btn--next" onClick="{{ tmNext }}" aria-label="Next member"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button>
+      </div>
+      <div class="pg-now">
+        <h3>{{ curName }}</h3>
+        <span class="pg-now__role" style="color:{{ fgMuted }}">{{ curRole }}</span>
+        <p class="pg-note" style="color:{{ fgMuted }}">{{ curNote }}</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- @shared:footer -->
+  <footer class="iq-footer">
+    <span>© 2026 Innodisk Corporation · iQ-Studio</span>
+    <div class="iq-footer__links">
+      <a href="index.html">Home</a><a href="get-started.html">Get Started</a><a href="docs/index.html">Docs</a><a href="product.html">Product</a><a href="benchmarks.html">Benchmarks</a><a href="architecture.html">Architecture</a><a href="in-the-news.html">In the News</a><a href="about.html">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+  <!-- @end:footer -->
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dark&quot;,&quot;light&quot;],&quot;default&quot;:&quot;dark&quot;,&quot;tsType&quot;:&quot;'dark' | 'light'&quot;}}">
+const TEAM = [["Allen Huang","Manager",["IoT","AI","C","C++","Python","Linux","Embedded System"]],["HueiRu Chen","Section Manager",["IoT","AI","C","Python","Embedded System"]],["Jerry Hong","Section Manager",[]],["Jacky Sung","Senior Engineer",["IoT","AI","Python","Linux","JavaScript","Docker","MQTT"]],["Wilson Yeh","Senior Engineer",["Embedded System","C","Python","Linux","AI","IoT"]],["ChihHsing Chen","Senior Engineer",["IoT","C","Python","Linux","Embedded System","C++"]],["Billy Chen","Senior Engineer",[]],["Joanna","Senior Engineer",[]],["Jin Yen","Senior Engineer",[]],["Hoi Lee","Engineer",[]],["Kyle","Engineer",["Linux","Python","OpenCV","Docker","Rust"]],["Sanoop","Engineer",["AI","Python"]],["Tihan Chuang","Part-time",["AI","Python"]]];
+
+// photos live in assets/team/<slug>.jpg (or .png); the slug is the lower-case name, e.g. assets/team/allen-huang.jpg
+// where the face sits inside each square crop (object-position), per photo; the default suits head-and-shoulders shots
+const POS = {};
+// photos whose background cannot be cut out cleanly (a large, busy mural): keep the photo, blur and fade everything but the person
+const SOFT = [];
+// companions drawn next to the illustrated cards (assets/team/pets/<name>.svg)
+// companions that are thin or long get a bit more room than the default 34% of the frame
+const PET_W = { snacks: '44%', girls: '43%', racket: '36%', dumbbell: '34%', 'dating-game': '33%', gamepad: '34%', protein: '40%', india: '41%', sleeping: '41%' };
+const PETS = { 'joanna': 'snacks', 'tihan-chuang': 'dog', 'hueiru-chen': 'pikachu', 'allen-huang': 'girls', 'jacky-sung': 'camera', 'wilson-yeh': 'dumbbell', 'billy-chen': 'racket', 'hoi-lee': 'camera', 'chihhsing-chen': 'dating-game', 'jerry-hong': 'gamepad', 'jin-yen': 'protein', 'kyle': 'sleeping' };
+// one line per person under the name (shown instead of a skills list)
+const NOTES = {
+  "joanna": "Crunch crunch… (Translation: I'm the one who updates this page, and I forgot to write my own.)",
+  "tihan-chuang": "Woof woof! (Translation: Joanna hasn't uploaded my words yet. I'm still waiting by the door.)",
+  "hueiru-chen": "Pika pika… (Translation: Joanna hasn't uploaded my words yet.)",
+  "allen-huang": "Daddy, play with me! (Translation: Dad's words are on hold, and Joanna hasn't uploaded them either.)",
+  "jacky-sung": "Click… (Translation: My words are still developing. Joanna hasn't uploaded them.)",
+  "wilson-yeh": "One more rep… (Translation: Joanna still hasn't uploaded my words.)",
+  "billy-chen": "Smash! (Translation: I hit my words over to Joanna. She hasn't returned them yet.)",
+  "hoi-lee": "Say cheese… (Translation: Joanna hasn't uploaded my words, so they're still out of focus.)",
+  "chihhsing-chen": "To be continued… (Translation: Joanna hasn't unlocked my story route yet.)",
+  "jerry-hong": "Loading… 99% (Translation: Joanna hasn't uploaded my words yet.)",
+  "jin-yen": "Shake shake… (Translation: Joanna hasn't uploaded my words, so I'm having my protein.)",
+  "sanoop": "Namaste! (Translation: I have something to say, but Joanna hasn't uploaded it yet.)",
+  "kyle": "Zzz… (Translation: Joanna hasn't uploaded my words. Wake me up when she does.)" };
+const slugOf = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// blue ink doodles: every shape is drawn around (0,0) with absolute M/L/C commands, then moved/scaled/rotated into the tile
+const SHAPES = {
+  chip: 'M-6 -6 L6 -6 L6 6 L-6 6 Z M-2.5 -2.5 L2.5 -2.5 L2.5 2.5 L-2.5 2.5 Z M-3 -9 L-3 -6 M3 -9 L3 -6 M-3 6 L-3 9 M3 6 L3 9 M-9 -3 L-6 -3 M-9 3 L-6 3 M6 -3 L9 -3 M6 3 L9 3',
+  circuit: 'M-9 6 L-3 6 L-3 0 L4 0 L4 -6 L9 -6 M-9 -4 L-6 -4 L-6 -8 L0 -8 M2 6 L9 6 M-1 6 C-1 7.5 1 7.5 1 6 C1 4.5 -1 4.5 -1 6 Z',
+  camera: 'M-9 -5 L-4 -5 L-2 -8 L2 -8 L4 -5 L9 -5 L9 7 L-9 7 Z M4 1 C4 3.2 2.2 5 0 5 C-2.2 5 -4 3.2 -4 1 C-4 -1.2 -2.2 -3 0 -3 C2.2 -3 4 -1.2 4 1 Z',
+  sparkle: 'M0 -9 C1.5 -3 3 -1.5 9 0 C3 1.5 1.5 3 0 9 C-1.5 3 -3 1.5 -9 0 C-3 -1.5 -1.5 -3 0 -9 Z',
+  neural: 'M-8 4 L-2 -5 L4 2 L8 -6 M-2 -5 L-1 7 M4 2 L-1 7 M-8 4 L-1 7',
+  bolt: 'M2 -9 L-5 1 L0 1 L-2 9 L6 -2 L1 -2 Z',
+  thermo: 'M-2 -9 L2 -9 L2 2 C5.5 3.2 5 8.5 0 8.5 C-5 8.5 -5.5 3.2 -2 2 Z M0 -5 L0 3.5',
+  terminal: 'M-9 -6 L9 -6 L9 6 L-9 6 Z M-5 -2 L-2 0 L-5 2 M0 3 L4 3',
+  wifi: 'M-8 -1 C-3 -6.5 3 -6.5 8 -1 M-4.5 2.5 C-2 0 2 0 4.5 2.5 M0 6 L0 6.2',
+  usb: 'M-9 -3 L1 -3 L1 3 L-9 3 Z M1 -1.5 L8 -1.5 L8 1.5 L1 1.5 M-6 -1 L-6 1 M-3 -1 L-3 1',
+  board: 'M-9 -6 L9 -6 L9 6 L-9 6 Z M-6 -3 L-6 -3.2 M6 -3 L6 -3.2 M-6 3 L-6 3.2 M6 3 L6 3.2 M-3 -1 L3 -1 L3 2 M-3 2 L0 2'
+};
+const SHAPE_KEYS = Object.keys(SHAPES);
+const ANCHORS = [[15, 16], [85, 16], [11, 50], [89, 50], [15, 84], [85, 84], [50, 10], [50, 90]];
+// move + scale + rotate every coordinate pair in an absolute path
+const place = (d, x, y, s, deg) => {
+  const c = Math.cos(deg * Math.PI / 180), sn = Math.sin(deg * Math.PI / 180);
+  return d.replace(/(-?[\d.]+)[ ,]+(-?[\d.]+)/g, (_, a, b) => { const px = a * s, py = b * s; return (x + px * c - py * sn).toFixed(1) + ' ' + (y + px * sn + py * c).toFixed(1); });
+};
+const CORNERS = [[13, 14], [87, 14], [13, 86], [87, 86]];
+const ART_ANCHORS = [[12, 11], [88, 11], [12, 89], [88, 89], [50, 7]];
+const doodles = (i, mode, pet) => {
+  const onPhoto = mode === true, art = mode === 'art';
+  let seed = i * 7919 + 17; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const pool = onPhoto ? CORNERS : art ? ART_ANCHORS.filter((a) => !(pet && a[0] > 70 && a[1] > 70)) : ANCHORS;
+  const anchors = pool.slice().sort(() => rnd() - .5).slice(0, onPhoto ? 2 : 3);
+  let d1 = '', d2 = '';
+  anchors.forEach(([ax, ay], k) => {
+    const shape = SHAPES[SHAPE_KEYS[Math.floor(rnd() * SHAPE_KEYS.length)]];
+    const s = (onPhoto ? .6 : art ? .62 : .72) + rnd() * (onPhoto ? .3 : art ? .2 : .5), r = (rnd() - .5) * 50;
+    d1 += place(shape, ax, ay, s, r) + ' ';
+    d2 += place(shape, ax + .7, ay - .5, s * 1.02, r + 3) + ' '; // a second, slightly off pass = marker look
+  });
+  return [d1.trim(), d2.trim()];
+};
+const initials = (name) => { const p = name.split(/\s+/); return (p[0][0] + (p[1] ? p[1][0] : '')).toUpperCase(); };
+
+class Component extends DCLogic {
+  state = { theme: IQ_THEME.saved.theme, pal: IQ_THEME.saved.pal, palOpen: false, prog: 0, sideOpen: false, navOpen: false, tm: 0, photos: {} };
+
+  componentDidMount() {
+    IQ_THEME.apply(this.state.theme || this.props.theme || 'dark');
+    // look for a photo per person (assets/team/<slug>.jpg, then .png); people without one keep the monogram tile
+    const found = {}; let pending = TEAM.length;
+    const done = () => { if (--pending > 0) return; const first = TEAM.findIndex(([n]) => found[slugOf(n)]); this.setState({ photos: found, tm: first >= 0 ? first : 0 }); };
+    TEAM.forEach(([n]) => {
+      const slug = slugOf(n); const tryExt = (exts) => {
+        if (!exts.length) return done();
+        const im = new Image(); im.onload = () => { found[slug] = 'assets/team/' + slug + exts[0]; done(); }; im.onerror = () => tryExt(exts.slice(1)); im.src = 'assets/team/' + slug + exts[0];
+      }; tryExt(['.svg', '.jpg', '.png']);
+    });
+    // autoplay: advance every 3-5 s. Paused while the pointer is over the stage, shortly after any manual move, when the tab is hidden, when the stage is off screen, or if the user prefers reduced motion.
+    let hover = false, lastTouch = 0;
+    const stageOf = (t) => t && t.closest ? t.closest('.pg-stage') : null;
+    document.addEventListener('pointerover', (e) => { hover = !!stageOf(e.target); });
+    document.addEventListener('pointerdown', (e) => { if (stageOf(e.target)) lastTouch = Date.now(); });
+    document.addEventListener('keydown', (e) => { if (stageOf(e.target)) lastTouch = Date.now(); });
+    document.addEventListener('click', (e) => { if (stageOf(e.target)) lastTouch = Date.now(); });
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tick = () => {
+      const el = document.querySelector('.pg-stage');
+      const r = el ? el.getBoundingClientRect() : null;
+      const visible = r && r.bottom > 0 && r.top < (window.innerHeight || 0);
+      if (!reduced && !hover && !document.hidden && visible && Date.now() - lastTouch > 4000) this.setState({ tm: (this.state.tm + 1) % TEAM.length });
+      setTimeout(tick, 3000 + Math.random() * 2000);
+    };
+    setTimeout(tick, 3000 + Math.random() * 2000);
+    // swipe and arrow keys (clicks and the buttons go through the template handlers)
+    const step = (dir) => this.setState({ tm: (this.state.tm + dir + TEAM.length) % TEAM.length });
+    let x0 = null;
+    document.addEventListener('pointerdown', (e) => { x0 = e.target.closest && e.target.closest('.pg-stage') ? e.clientX : null; });
+    document.addEventListener('pointerup', (e) => { if (x0 === null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 48) step(dx < 0 ? 1 : -1); });
+    document.addEventListener('keydown', (e) => { if (!(e.target.classList && e.target.classList.contains('pg-stage'))) return; if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+  }
+
+  renderVals() {
+    const name = this.state.theme || this.props.theme || 'dark';
+    const { t, pal } = IQ_THEME.resolve(name, this.state.pal);
+    return Object.assign({}, t, {
+      ...IQ_DOCS.vals(this, { TOC: [], ACTIVE: '', SIDE: [], t, name, pal }),
+      people: TEAM.map(([name, role], i) => {
+        const photo = this.state.photos[slugOf(name)] || ''; const slug = slugOf(name); const soft = !!photo && SOFT.indexOf(slug) >= 0; const isArt = /\.svg$/.test(photo); const petName = isArt ? PETS[slugOf(name)] : ''; const [d1, d2] = doodles(i, isArt ? 'art' : !!photo, !!petName);
+        const n = TEAM.length; let d = ((i - this.state.tm) % n + n) % n; if (d > n / 2) d -= n; const rd = d; d = Math.max(-2, Math.min(2, d)); const ad = Math.abs(d); const far = Math.abs(rd) > 2;
+        return { name, role, ini: initials(name), photo, photoShow: photo ? 'block' : 'none', fit: /\.svg$/.test(photo) ? 'contain' : 'cover', flt: /\.svg$/.test(photo) ? 'none' : 'grayscale(.45) contrast(1.05)', softShow: soft ? 'block' : 'none', inkZ: 2, mask: soft ? 'radial-gradient(ellipse 52% 62% at 50% 56%, #000 58%, transparent 100%)' : 'none', iniShow: photo ? 'none' : 'grid', pos: (POS[slugOf(name)] || ['50% 20%', 1])[0], zoom: isArt ? 'scale(.74)' : 'scale(' + (POS[slugOf(name)] || ['', 1])[1] + ')', fclass: isArt ? 'is-art' : '', pet: petName ? 'assets/team/pets/' + petName + '.svg' : '', petShow: petName ? 'block' : 'none', petW: PET_W[petName] || '34%', d1, d2, d, ad, tilt: ((i * 37) % 5) - 2, no: String(i + 1).padStart(2, '0'), z: 20 - Math.abs(rd), op: far ? 0 : 1, pe: far ? 'none' : 'auto', pick: () => this.setState({ tm: i }) };
+      }),
+      tmPrev: () => this.setState({ tm: (this.state.tm - 1 + TEAM.length) % TEAM.length }),
+      tmNext: () => this.setState({ tm: (this.state.tm + 1) % TEAM.length }),
+      curName: TEAM[this.state.tm][0], curRole: TEAM[this.state.tm][1], curNote: NOTES[slugOf(TEAM[this.state.tm][0])] || "I have something to say, but Joanna hasn’t uploaded it yet."
+    });
+  }
+}
+
+</script>
+</body>
+</html>
