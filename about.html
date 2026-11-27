@@ -396,7 +396,7 @@
 
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dark&quot;,&quot;light&quot;],&quot;default&quot;:&quot;dark&quot;,&quot;tsType&quot;:&quot;'dark' | 'light'&quot;}}">
-const TEAM = [["Allen Huang","Manager",["IoT","AI","C","C++","Python","Linux","Embedded System"]],["HueiRu Chen","Section Manager",["IoT","AI","C","Python","Embedded System"]],["Jerry Hong","Section Manager",[]],["Jacky Sung","Senior Engineer",["IoT","AI","Python","Linux","JavaScript","Docker","MQTT"]],["Wilson Yeh","Senior Engineer",["Embedded System","C","Python","Linux","AI","IoT"]],["ChihHsing Chen","Senior Engineer",["IoT","C","Python","Linux","Embedded System","C++"]],["Billy Chen","Senior Engineer",[]],["Joanna","Senior Engineer",[]],["Jin Yen","Senior Engineer",[]],["Hoi Lee","Engineer",[]],["Kyle","Engineer",["Linux","Python","OpenCV","Docker","Rust"]],["Sanoop","Engineer",["AI","Python"]],["Tihan Chuang","Part-time",["AI","Python"]]];
+const TEAM = [["Allen Huang","Manager",["IoT","AI","C","C++","Python","Linux","Embedded System"]],["HueiRu Chen","Section Manager",["IoT","AI","C","Python","Embedded System"]],["Jerry Hong","Section Manager",[]],["Jacky Sung","Senior Engineer",["IoT","AI","Python","Linux","JavaScript","Docker","MQTT"]],["Wilson Yeh","Senior Engineer",["Embedded System","C","Python","Linux","AI","IoT"]],["ChihHsing Chen","Senior Engineer",["IoT","C","Python","Linux","Embedded System","C++"]],["Billy Chen","Senior Engineer",[]],["Joanna Lee","Senior Engineer",[]],["Jin Yen","Senior Engineer",[]],["Hoi Lee","Engineer",[]],["Kyle Lin","Engineer",["Linux","Python","OpenCV","Docker","Rust"]],["Sanoop","Engineer",["AI","Python"]],["Tihan Chuang","Part-time",["AI","Python"]]];
 
 // photos live in assets/team/<slug>.jpg (or .png); the slug is the lower-case name, e.g. assets/team/allen-huang.jpg
 // where the face sits inside each square crop (object-position), per photo; the default suits head-and-shoulders shots
@@ -405,23 +405,23 @@ const POS = {};
 const SOFT = [];
 // companions drawn next to the illustrated cards (assets/team/pets/<name>.svg)
 // companions that are thin or long get a bit more room than the default 34% of the frame
-const PET_W = { snacks: '44%', girls: '43%', racket: '36%', dumbbell: '34%', 'dating-game': '33%', gamepad: '34%', protein: '40%', india: '41%', sleeping: '41%' };
-const PETS = { 'joanna': 'snacks', 'tihan-chuang': 'dog', 'hueiru-chen': 'pikachu', 'allen-huang': 'girls', 'jacky-sung': 'camera', 'wilson-yeh': 'dumbbell', 'billy-chen': 'racket', 'hoi-lee': 'camera', 'chihhsing-chen': 'dating-game', 'jerry-hong': 'gamepad', 'jin-yen': 'protein', 'kyle': 'sleeping' };
+const PET_W = { dslr: '42%', snacks: '44%', girls: '43%', racket: '36%', dumbbell: '44%', 'dating-game': '33%', gamepad: '34%', protein: '40%', india: '41%', sleeping: '41%' };
+const PETS = { 'joanna-lee': 'snacks', 'tihan-chuang': 'dog', 'hueiru-chen': 'pikachu', 'allen-huang': 'girls', 'jacky-sung': 'camera', 'wilson-yeh': 'dumbbell', 'billy-chen': 'racket', 'hoi-lee': 'dslr', 'chihhsing-chen': 'dating-game', 'jerry-hong': 'gamepad', 'jin-yen': 'protein', 'kyle-lin': 'sleeping' };
 // one line per person under the name (shown instead of a skills list)
 const NOTES = {
-  "joanna": "Crunch crunch… (Translation: I'm the one who updates this page, and I forgot to write my own.)",
+  "joanna-lee": "Hope you like this website 💙 If not, that is okay. I like it.",
   "tihan-chuang": "Woof woof! (Translation: Joanna hasn't uploaded my words yet. I'm still waiting by the door.)",
-  "hueiru-chen": "Pika pika… (Translation: Joanna hasn't uploaded my words yet.)",
-  "allen-huang": "Daddy, play with me! (Translation: Dad's words are on hold, and Joanna hasn't uploaded them either.)",
+  "hueiru-chen": "The best way to predict the future is to invent it.",
+  "allen-huang": "Engineer. Husband. Dad of two cuties.",
   "jacky-sung": "Click… (Translation: My words are still developing. Joanna hasn't uploaded them.)",
   "wilson-yeh": "One more rep… (Translation: Joanna still hasn't uploaded my words.)",
-  "billy-chen": "Smash! (Translation: I hit my words over to Joanna. She hasn't returned them yet.)",
-  "hoi-lee": "Say cheese… (Translation: Joanna hasn't uploaded my words, so they're still out of focus.)",
-  "chihhsing-chen": "To be continued… (Translation: Joanna hasn't unlocked my story route yet.)",
+  "billy-chen": "Ta-da!",
+  "hoi-lee": "Don't worry about it~",
+  "chihhsing-chen": "Every 60 seconds in Africa, a minute passes.",
   "jerry-hong": "Loading… 99% (Translation: Joanna hasn't uploaded my words yet.)",
   "jin-yen": "Shake shake… (Translation: Joanna hasn't uploaded my words, so I'm having my protein.)",
   "sanoop": "Namaste! (Translation: I have something to say, but Joanna hasn't uploaded it yet.)",
-  "kyle": "Zzz… (Translation: Joanna hasn't uploaded my words. Wake me up when she does.)" };
+  "kyle-lin": "Zzz… (Translation: Joanna hasn't uploaded my words. Wake me up when she does.)" };
 const slugOf = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // blue ink doodles: every shape is drawn around (0,0) with absolute M/L/C commands, then moved/scaled/rotated into the tile
 const SHAPES = {
