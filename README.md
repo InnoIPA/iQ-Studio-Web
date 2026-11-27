@@ -1,4 +1,4 @@
-# iQ-Studio
+# iQ-Studio-Web
 
 <p align="center">
   <picture>
