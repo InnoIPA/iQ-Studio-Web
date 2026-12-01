@@ -18,6 +18,8 @@
 
 iQ-Studio is Innodisk's edge AI platform, built with Qualcomm. It puts ready-to-run applications — vision, generative AI and multi-stream video perception — directly on Innodisk Qualcomm Dragonwing hardware, so you can see them working on a real board in minutes instead of assembling a stack yourself.
 
+**Website:** https://iqstudio.innodisk.com
+
 This repository contains the source of the iQ-Studio website and its documentation. Every page is a self-contained HTML file: open `index.html` in your browser, no installation or build step needed.
 
 ## Home
