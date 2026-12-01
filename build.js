@@ -12,9 +12,14 @@ const ROOT = __dirname;
 const SHARED = path.join(ROOT, 'shared');
 const CHECK = process.argv.includes('--check');
 
+// Files are read with CRLF folded to LF and written back in their original line-ending style,
+// so Windows checkouts (autocrlf) match the patterns below.
+const readSrc = (p) => fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
+const writeSrc = (p, text) => fs.writeFileSync(p, fs.readFileSync(p, 'utf8').includes('\r\n') ? text.replace(/\n/g, '\r\n') : text);
+
 const parts = {};
 for (const f of fs.readdirSync(SHARED).filter(f => f.endsWith('.html'))) {
-  parts[f.replace(/\.html$/, '')] = fs.readFileSync(path.join(SHARED, f), 'utf8').replace(/\s+$/, '');
+  parts[f.replace(/\.html$/, '')] = readSrc(path.join(SHARED, f)).replace(/\s+$/, '');
 }
 
 // The shared nav marks "Docs" as the current page; pages outside the docs say which item is theirs instead.
@@ -52,14 +57,14 @@ const BLOCK = /([ \t]*)<!-- @shared:([\w-]+) -->\n[\s\S]*?\n[ \t]*<!-- @end:\2 -
 let stale = 0, changed = 0;
 
 for (const f of pages) {
-  const src = fs.readFileSync(path.join(ROOT, f), 'utf8');
+  const src = readSrc(path.join(ROOT, f));
   const out = src.replace(BLOCK, (all, indent, name) => {
     if (!(name in parts)) throw new Error(f + ': unknown shared part "' + name + '" (no shared/' + name + '.html)');
     return indent + '<!-- @shared:' + name + ' -->\n' + forPage(f, name, parts[name]) + '\n' + indent + '<!-- @end:' + name + ' -->';
   });
   if (out !== src) {
     if (CHECK) { stale++; console.log('out of date:', f); }
-    else { fs.writeFileSync(path.join(ROOT, f), out); changed++; console.log('updated:', f); }
+    else { writeSrc(path.join(ROOT, f), out); changed++; console.log('updated:', f); }
   }
 }
 // ── iQ-Studio architecture diagram on the home page: regenerate it from iq-family-data.js (the same data the Architecture page reads) ──
@@ -118,12 +123,12 @@ function familyHtml(F) {
 {
   const FAMILY_BLOCK = /([ \t]*)<!-- @family -->\n[\s\S]*?\n[ \t]*<!-- @end:family -->/;
   const file = 'index.html';
-  const src = fs.readFileSync(path.join(ROOT, file), 'utf8');
+  const src = readSrc(path.join(ROOT, file));
   if (!FAMILY_BLOCK.test(src)) throw new Error(file + ': missing <!-- @family --> block');
   const out = src.replace(FAMILY_BLOCK, (all, indent) => indent + '<!-- @family -->\n' + familyHtml(familyWin.IQ_FAMILY) + '\n' + indent + '<!-- @end:family -->');
   if (out !== src) {
     if (CHECK) { stale++; console.log('out of date:', file, '(architecture diagram)'); }
-    else { fs.writeFileSync(path.join(ROOT, file), out); changed++; console.log('updated:', file, '(architecture diagram)'); }
+    else { writeSrc(path.join(ROOT, file), out); changed++; console.log('updated:', file, '(architecture diagram)'); }
   }
 }
 
@@ -135,18 +140,18 @@ for (const g of win.IQ_PAGES.SIDE) {
   for (const [sideTitle, file, , uniqueName] of g.pages) {
     const title = uniqueName || sideTitle;
     if (file === '#') continue;
-    const src = fs.readFileSync(path.join(ROOT, file), 'utf8');
+    const src = readSrc(path.join(ROOT, file));
     const m = src.match(/^const TOC = (\[[\s\S]*?\n\]);/m);
     const toc = m ? vm.runInNewContext(m[1]) : [];
     INDEX.push({ f: file, title, group: g.name, secs: toc.map(t => [t[0], t[1]]) });
   }
 }
 const SEARCH = path.join(ROOT, 'assets/js/docs-search.js');
-const sSrc = fs.readFileSync(SEARCH, 'utf8');
+const sSrc = readSrc(SEARCH);
 const sOut = sSrc.replace(/^  var INDEX = .*;$/m, () => '  var INDEX = ' + JSON.stringify(INDEX) + ';');
 if (sOut !== sSrc) {
   if (CHECK) { stale++; console.log('out of date: docs-search.js (search index)'); }
-  else { fs.writeFileSync(SEARCH, sOut); changed++; console.log('updated: docs-search.js (search index)'); }
+  else { writeSrc(SEARCH, sOut); changed++; console.log('updated: docs-search.js (search index)'); }
 }
 
 if (CHECK) { console.log(stale ? stale + ' file(s) out of date — run: node build.js' : 'all up to date'); process.exit(stale ? 1 : 0); }
