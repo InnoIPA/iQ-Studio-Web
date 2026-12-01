@@ -103,6 +103,9 @@ a.iq-nav__link--current, a.iq-nav__link--current:hover { color:var(--core-fg); }
 .iq-dd__panel a:hover { background:var(--core-chip-bg); }
 .iq-dd__panel b { font-size:13.5px; font-weight:600; }
 .iq-dd__panel span { font-size:12px; font-weight:500; color:var(--core-fg-muted); }
+.iq-dd__panel a.iq-dd__nested { padding-left:26px; }
+.iq-dd__panel a.iq-dd__nested b { font-size:12.5px; font-weight:500; color:var(--core-fg-muted); }
+.iq-dd__panel a.iq-dd__nested:hover b { color:inherit; }
 /* second level: fly-out to the side of a sub-menu item */
 .iq-sub { position:relative; }
 .iq-sub > a { position:relative; padding-right:30px; }

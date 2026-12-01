@@ -147,7 +147,7 @@ window.IQ_DOCS = (function () {
     }, IQ_THEME.controls(c, name), {
       sideGroups: SIDE.map(function (g) {
         // Collapsed by default unless the group holds the current page; user toggles override.
-        var hasActive = g.pages.some(function (pg) { return pg[0] === ACTIVE; });
+        var hasActive = g.pages.some(function (pg) { return (pg[3] || pg[0]) === ACTIVE; });
         var ov = (st.sideCol || {})[g.name];
         var open = ov === undefined ? hasActive : ov;
         return {
@@ -160,20 +160,33 @@ window.IQ_DOCS = (function () {
           listDisplay: open ? 'flex' : 'none',
           chev: open ? 'rotate(90deg)' : 'rotate(0deg)',
           ariaExp: open ? 'true' : 'false',
+          // Entry: [title, file, level?, uniqueName?]. level 'h' = a non-link heading row; level 1, 2 = indent depth.
+          // uniqueName (optional) is the page's own ACTIVE / search title when the sidebar title is shorter or repeated.
           pages: g.pages.map(function (pg) {
-            var p = pg[0], href = pg[1];
-            var soon = href === '#';
+            var p = pg[0], href = pg[1], key = pg[3] || pg[0];
+            var heading = pg[2] === 'h';
+            var depth = typeof pg[2] === 'number' ? pg[2] : 0;
+            var soon = href === '#' && !heading;
+            var on = !heading && key === ACTIVE;
             return {
-              name: p, href: soon ? undefined : IQ_PAGES.url(href),
-              bg: p === ACTIVE ? 'color-mix(in srgb, var(--acBg) 14%, transparent)' : 'transparent',
-              fg: p === ACTIVE ? 'var(--ac)' : t.fgMuted,
-              edge: p === ACTIVE ? 'var(--ac)' : 'transparent',
-              dotOp: p === ACTIVE ? 1 : 0,
+              name: p, href: (soon || heading) ? undefined : IQ_PAGES.url(href),
+              bg: on ? 'color-mix(in srgb, var(--acBg) 14%, transparent)' : 'transparent',
+              fg: heading ? t.fgFaint : (on ? 'var(--ac)' : t.fgMuted),
+              edge: on ? 'var(--ac)' : 'transparent',
+              dotOp: on ? 1 : 0,
               soon: soon ? 'true' : 'false',
               pending: soon,
               op: soon ? 0.5 : 1,
-              pe: soon ? 'none' : 'auto',
-              soonOp: soon ? 1 : 0
+              pe: (soon || heading) ? 'none' : 'auto',
+              soonOp: soon ? 1 : 0,
+              pad: heading ? '14px 10px 4px 16px' : '7px 10px 7px ' + (16 + depth * 14) + 'px',
+              fs: heading ? '10px' : '13px',
+              fwt: heading ? '600' : '500',
+              tt: heading ? 'uppercase' : 'none',
+              ls: heading ? '.14em' : 'normal',
+              fw: heading ? '600' : '400',
+              mpad: heading ? '12px 10px 4px' : '8px 10px 8px ' + (10 + depth * 14) + 'px',
+              mfs: heading ? '10px' : '13.5px'
             };
           })
         };

@@ -3,8 +3,8 @@
 //   node build.js          copy shared/<name>.html into every page's  <!-- @shared:<name> --> … <!-- @end:<name> -->  block
 //   node build.js --check  only report pages that are out of date (exit 1 if any), changes nothing
 //
-// Edit a part ONCE in shared/, run `node build.js`, and all pages are updated. Pages stay complete,
-// self-contained files — nothing is loaded at runtime, so double-click / file:// / any web host all work.
+// Edit a part ONCE in shared/, run `node build.js`, and all pages are updated. The parts are inlined into
+// each page, so pages never fetch them at runtime and double-click / file:// / any web host all work.
 const fs = require('fs');
 const path = require('path');
 
@@ -132,7 +132,8 @@ const win = {};
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'assets/js/iq-pages.js'), 'utf8'), { window: win });
 const INDEX = [];
 for (const g of win.IQ_PAGES.SIDE) {
-  for (const [title, file] of g.pages) {
+  for (const [sideTitle, file, , uniqueName] of g.pages) {
+    const title = uniqueName || sideTitle;
     if (file === '#') continue;
     const src = fs.readFileSync(path.join(ROOT, file), 'utf8');
     const m = src.match(/^const TOC = (\[[\s\S]*?\n\]);/m);
