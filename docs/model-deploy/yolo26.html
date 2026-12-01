@@ -219,7 +219,7 @@
       <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:18px"><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">Model Deploy</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">YOLO26</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">INT8</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">EXMP-Q911</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">iQ-Foundry</span></div>
       <p style="margin:18px 0 0; font-size:17px; line-height:1.8; transition:color 1s ease; color:{{ fgMuted }}">This iQ-Studio tutorial follows the <a href="https://github.com/InnoIPA/iQ-Foundry" target="_blank" rel="noopener">iQ-Foundry</a> YOLO26 workflow for EXMP-Q911 (Qualcomm QCS9075). It covers the default flow for INT8 quantization, conversion, quality assurance, and ADB-based inference.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/yolo-model-deploy-overview.png" alt="YOLO model deploy overview" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/yolo-model-deploy-overview.png" alt="YOLO model deploy overview" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">YOLO model deploy overview</figcaption>
       </figure>
 
@@ -250,7 +250,7 @@
       <h2 id="step1" style="margin:44px 0 0; font-size:26px; font-weight:600; letter-spacing:-.02em; padding-top:22px; transition:border-color 1s ease; border-top:1px solid {{ line }}">Step 1. Connect Device</h2>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">Connect the Qualcomm Dragonwing IQ9 target to the host with a USB-C cable.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/iq9-usb-connection.png" alt="Host to target USB-C connection" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/iq9-usb-connection.png" alt="Host to target USB-C connection" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">Host to target USB-C connection</figcaption>
       </figure>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">adb reference: <a href="https://developer.android.com/tools/adb" target="_blank" rel="noopener">adb overview</a>. No steps are required from that page for this tutorial.</p>
@@ -268,7 +268,7 @@
       </div>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">This prepares the Python environment, installs the required host packages, and checks ADB access.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/setup-script-output.png" alt="Setup script output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/setup-script-output.png" alt="Setup script output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">Setup script output</figcaption>
       </figure>
 
@@ -302,7 +302,7 @@
       </div>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">When prompted, enter the requested model and calibration paths.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/qc-configure-output.png" alt="QC configure output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/qc-configure-output.png" alt="QC configure output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">QC configure output</figcaption>
       </figure>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">Run the mode:</p>
@@ -316,7 +316,7 @@
       </div>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">This generates the converted YOLO <code style="font-family:'JetBrains Mono',monospace; font-size:13px; padding:2px 7px; border-radius:5px; transition:background 1s ease; background:{{ chipBg }}; color:var(--ac)">.tflite</code> model in the output directory.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/qc-mode-output.png" alt="QC mode output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/qc-mode-output.png" alt="QC mode output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">QC mode output</figcaption>
       </figure>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">Output location: <code style="font-family:'JetBrains Mono',monospace; font-size:13px; padding:2px 7px; border-radius:5px; transition:background 1s ease; background:{{ chipBg }}; color:var(--ac)">out/model/yolov26/</code></p>
@@ -353,7 +353,7 @@
       </div>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">This produces the FP versus INT8 quality comparison report.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/map-mode-output.png" alt="mAP mode output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/map-mode-output.png" alt="mAP mode output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">mAP mode output</figcaption>
       </figure>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">Output location: <code style="font-family:'JetBrains Mono',monospace; font-size:13px; padding:2px 7px; border-radius:5px; transition:background 1s ease; background:{{ chipBg }}; color:var(--ac)">out/mAP_results/yolov26/</code></p>
@@ -381,11 +381,11 @@
       </div>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">This runs inference on the target and saves the generated result artifacts.</p>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/test-mode-output.png" alt="Test mode output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/test-mode-output.png" alt="Test mode output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">Test mode output</figcaption>
       </figure>
       <figure style="margin:18px 0 0; border-radius:10px; overflow:hidden; transition:border-color 1s ease, background 1s ease; border:1px solid {{ line }}; background:{{ panelBg }}">
-        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/main/tutorials/model-deploy/cv/yolo26/fig/inference-output.png" alt="Inference output" loading="lazy" style="display:block; width:100%">
+        <img src="https://raw.githubusercontent.com/InnoIPA/iQ-Studio/v0.0.13/tutorials/model-deploy/cv/yolo26/fig/inference-output.png" alt="Inference output" loading="lazy" style="display:block; width:100%">
         <figcaption style="padding:9px 13px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">Inference output</figcaption>
       </figure>
       <p style="margin:14px 0 0; font-size:15.5px; line-height:1.85; transition:color 1s ease; color:{{ fgMuted }}">This inference example was generated using a pretrained <a href="https://docs.ultralytics.com/models/yolo26/" target="_blank" rel="noopener">Ultralytics YOLO26 model</a>.</p>
