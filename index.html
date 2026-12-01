@@ -100,12 +100,14 @@
     .rwd-rotrow { flex-direction: column !important; gap: 10px !important; text-align: center !important; }
     .rwd-rotwant { font-size: 17px !important; }
     .rwd-rotarrow { display: none !important; }
-    .rwd-rotlink { max-width: 100% !important; font-size: 13px !important; padding: 8px 14px !important; flex-wrap: wrap !important; justify-content: center !important; overflow-wrap: anywhere !important; text-align: center !important; }
+    .rwd-rotlink { max-width: 100% !important; font-size: 12px !important; padding: 8px 12px !important; flex-wrap: nowrap !important; justify-content: center !important; align-items: center !important; gap: 8px !important; overflow-wrap: anywhere !important; text-align: left !important; line-height: 1.5 !important; }
+    .rwd-rotlink > span { flex: none !important; }
+    .rwd-rotlink .rwd-rotrepo { flex: 0 1 auto !important; min-width: 0 !important; overflow-wrap: anywhere !important; }
     .rwd-heroblock { gap: 20px !important; }
     .rwd-btns { flex-direction: column !important; width: 240px !important; gap: 10px !important; }
     .rwd-btns > span, .rwd-btns > a { justify-content: center !important; padding: 13px 20px !important; font-size: 13.5px !important; white-space: nowrap !important; }
-    .rwd-panelgrid { grid-template-columns: 1fr !important; height: 300px !important; }
-    .rwd-panelgrid > div:last-child { display: none !important; }
+    .rwd-panelgrid { grid-template-columns: 1fr !important; height: auto !important; }
+    .rwd-panelgrid > div:last-child { padding: 14px 12px !important; font-size: 10.5px !important; border-top: 1px solid rgba(150,170,255,.14); }
     .rwd-codecol { font-size: 10px !important; line-height: 1.85 !important; border-right: none !important; padding: 14px 12px !important; }
     .rwd-gutter { display: none !important; }
     .rwd-kicker { font-size: 9.5px !important; letter-spacing: .16em !important; }
@@ -127,6 +129,8 @@
     .rwd-intro { display: none !important; }
     .rwd-bento { grid-template-columns: 1fr !important; }
     .rwd-shot { margin-top: -160px !important; }
+    .rwd-codecol { overflow-x: hidden !important; }
+    .rwd-codecol > div:not(.rwd-gutter) { white-space: pre-wrap !important; overflow-wrap: anywhere !important; min-width: 0 !important; }
     .rwd-rail, .rwd-content, .rwd-cards { padding-left: 22px !important; padding-right: 22px !important; }
     .rwd-rail { padding-top: 76px !important; padding-bottom: 14px !important; }
     .rwd-content { padding-top: 34px !important; padding-bottom: 80px !important; }
@@ -355,7 +359,7 @@
               <span class="rwd-rotarrow" style="font-size:17px; color:{{ kicker }}; animation:hrArrow 1.8s ease-in-out infinite">→</span>
               <a href="{{ rotHref }}" target="_blank" rel="noopener" class="rwd-rotlink" style="display:inline-flex; align-items:center; gap:10px; padding:8px 16px; border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:14px; font-weight:500; background:rgba(255,255,255,.14); border:1px solid rgba(200,225,255,.4); color:{{ ghostFg }}; backdrop-filter:blur(6px); transition:background .25s ease, transform .25s ease" style-hover="background:rgba(255,255,255,.24); transform:translateY(-1px)">
                 <span style="padding:2px 7px; border-radius:5px; background:color-mix(in srgb, var(--acSoft) 30%, transparent); font-size:10.5px; letter-spacing:.1em">{{ rotTag }}</span>
-                {{ rotRepo }}
+                <span class="rwd-rotrepo">{{ rotRepo }}</span>
                 <span style="opacity:.8">↗</span>
               </a>
             </span>
