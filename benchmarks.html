@@ -237,7 +237,7 @@
       <div class="iq-sub"><a href="docs/index.html"><b>Starting Guides</b><span>Power on, flash, connect</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/index.html"><b>Overview</b></a><a href="docs/starting-guides/q911-quick-start.html"><b>Q911 Quick Start</b></a><a href="docs/starting-guides/q911-image-flashing.html"><b>Q911 Image Flashing</b></a><a href="docs/starting-guides/windows-flashing.html"><b>Windows Flashing</b></a><a href="docs/starting-guides/qualcomm-ota.html"><b>Qualcomm OTA</b></a></div></div></div>
       <div class="iq-sub"><a href="docs/avl/vendor-list.html"><b>AVL</b><span>Approved cameras and vendors</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/avl/vendor-list.html"><b>Approved Vendor List</b></a><a href="docs/avl/gmsl-camera.html"><b>GMSL Camera</b></a><a href="docs/avl/mipi-camera.html"><b>MIPI Camera</b></a><a href="docs/avl/camera-adapter-boards.html"><b>Camera Adapter Boards</b></a><a href="docs/avl/embedded-peripheral.html"><b>Embedded Peripheral Modules</b></a></div></div></div>
       <div class="iq-sub"><a href="docs/applications/overview.html"><b>Applications</b><span>Ready-to-run demos</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/applications/overview.html"><b>Overview</b></a><a href="docs/applications/iqs-launcher.html"><b>iqs-launcher</b></a><a href="docs/applications/iqs-vlm.html"><b>iQS-VLM</b></a><a href="docs/applications/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/applications/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/applications/yolov10n.html"><b>YOLOv10n</b></a></div></div></div>
-      <div class="iq-sub"><a href="docs/model-deploy/overview.html"><b>Model Deploy</b><span>Bring your own model</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/model-deploy/overview.html"><b>Overview</b></a><a href="docs/model-deploy/yolo26.html"><b>YOLO26</b></a><a href="docs/model-deploy/iq-foundry-model-selection.html"><b>iQ-Foundry Model Selection</b></a></div></div></div>
+      <div class="iq-sub"><a href="docs/model-deploy/overview.html"><b>Model Deploy</b><span>Bring your own model</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/model-deploy/overview.html"><b>Overview</b></a><a href="docs/model-deploy/cv.html"><b>Vision Models</b></a><a href="docs/model-deploy/iq-foundry-model-selection.html"><b>iQ-Foundry Model Selection</b></a></div></div></div>
       <div class="iq-sub"><a href="docs/sdks/overview.html"><b>SDKs</b><span>GenieX, QVADK, Streampipe</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/sdks/overview.html"><b>Overview</b></a><a href="docs/sdks/iqs-vlm-open-webui.html"><b>iQS-VLM Open WebUI</b></a><a href="docs/sdks/iqs-streampipe.html"><b>iQS-Streampipe</b></a><a href="docs/sdks/iqs-qvadk.html"><b>iQS-QVADK</b></a><a href="docs/sdks/geniex.html"><b>GenieX</b></a></div></div></div>
       <div class="iq-sub"><a href="docs/benchmarks/overview.html"><b>Benchmarks</b><span>Measured results</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="docs/benchmarks/overview.html"><b>Overview</b></a><a href="docs/benchmarks/multi-stream.html"><b>IQ-9075 Multi-stream Inference</b></a><a href="docs/benchmarks/multistream-scaling.html"><b>IQ-9075 Multi-stream Scaling</b></a><a href="docs/benchmarks/perception.html"><b>IQ-9075 Perception AI</b></a><a href="docs/benchmarks/iq-foundry-models.html"><b>IQ-9075 iQ-Foundry Models</b></a><a href="docs/benchmarks/iq-8275-streampipe.html"><b>IQ-8275 Streampipe Inference</b></a></div></div></div>
         </div></div>
@@ -494,10 +494,15 @@
     <section id="choose" class="bmd-sec" style="border-top:1px solid {{ line }}; background:{{ bg2 }}">
       <div class="bmd-rail" style="border-right:1px solid {{ line }}">
         <span class="bmd-label">04 / iQ-Foundry models</span>
-        <h2 class="bmd-h2">INT8 makes the model about 3.5× smaller and 30–42% faster, for an 8–11% mAP drop.</h2>
-        <p class="bmd-rp" style="color:{{ fgMuted }}">iQ-Foundry conversions on EXMP-Q911, LiteRT runtime. The report also covers ONNX Runtime and W8A16.</p>
+        <h2 class="bmd-h2">{{ taskTitle }}</h2>
+        <p class="bmd-rp" style="color:{{ fgMuted }}">{{ taskDesc }}</p>
       </div>
       <div class="bmd-content">
+        <div class="bmd-plat" role="tablist" aria-label="Task">
+          <sc-for list="{{ taskTabs }}" as="k" hint-placeholder-count="4">
+            <span class="bmd-platbtn" role="tab" onClick="{{ k.pick }}" style="background:{{ k.bg }}; color:{{ k.fg }}; border:1px solid {{ k.bd }}">{{ k.name }}</span>
+          </sc-for>
+        </div>
         <div class="bmd-fcharts">
           <sc-for list="{{ fcharts }}" as="ch" hint-placeholder-count="3">
             <div class="bmd-fchart" style="border:1px solid {{ line }}; background:{{ chipBg }}">
@@ -638,14 +643,58 @@ const PERC = [
 ];
 
 // iQ-Foundry Model Benchmark, LiteRT table: [model, precision, reference mAP, converted mAP, delta, ms, MB]
-const FOUNDRY_ROWS = [
-  ['yolov26n', 'FP32', '0.5232', '0.5205', '-0.50%', '7.126', '9.7'],
-  ['yolov11n', 'FP32', '0.5287', '0.5279', '-0.15%', '7.257', '10.5'],
-  ['yolov10n', 'FP32', '0.5258', '0.5273', '+0.28%', '7.803', '9.3'],
-  ['yolov26n', 'INT8', '0.5232', '0.4635', '-11.40%', '4.974', '2.8'],
-  ['yolov11n', 'INT8', '0.5287', '0.4860', '-8.06%', '4.743', '2.9'],
-  ['yolov10n', 'INT8', '0.5258', '0.4770', '-9.28%', '4.504', '2.6']
-];
+// iQ-Foundry benchmark, LiteRT runtime: [model, precision, reference accuracy, converted accuracy, delta, ms, MB], one table per task.
+const FOUNDRY_TASKS = {
+  detect: {
+    btn: 'Detection', subject: 'the model', metric: 'mAP', accTitle: 'Accuracy (converted mAP@0.5)', href: 'docs/benchmarks/iq-foundry-detect.html',
+    rows: [
+      ['yolov26n', 'FP32', '0.5232', '0.5205', '-0.50%', '7.126', '9.7'],
+      ['yolov11n', 'FP32', '0.5287', '0.5279', '-0.15%', '7.257', '10.5'],
+      ['yolov10n', 'FP32', '0.5258', '0.5273', '+0.28%', '7.803', '9.3'],
+      ['yolov26n', 'INT8', '0.5232', '0.4635', '-11.40%', '4.974', '2.8'],
+      ['yolov11n', 'INT8', '0.5287', '0.4860', '-8.06%', '4.743', '2.9'],
+      ['yolov10n', 'INT8', '0.5258', '0.4770', '-9.28%', '4.504', '2.6']
+    ]
+  },
+  pose: {
+    btn: 'Pose', subject: 'YOLO26n-pose', metric: 'mAP', accTitle: 'Accuracy (converted keypoint mAP@0.5)', href: 'docs/benchmarks/iq-foundry-pose.html',
+    rows: [
+      ['yolo26n-pose', 'FP32', '0.8043', '0.8046', '+0.04%', '8.882', '11.8'],
+      ['yolo26n-pose', 'INT8', '0.8043', '0.7959', '-1.04%', '5.023', '3.3']
+    ]
+  },
+  segment: {
+    btn: 'Segmentation', subject: 'YOLO26n-seg', metric: 'mAP', accTitle: 'Accuracy (converted mask mAP@0.5)', href: 'docs/benchmarks/iq-foundry-segment.html',
+    rows: [
+      ['yolo26n-seg', 'FP32', '0.4925', '0.4881', '-0.89%', '8.887', '11.0'],
+      ['yolo26n-seg', 'INT8', '0.4925', '0.4446', '-9.73%', '4.771', '3.1']
+    ]
+  },
+  classify: {
+    btn: 'Classification', subject: 'ResNet50', metric: 'top-1', accTitle: 'Accuracy (converted top-1)', href: 'docs/benchmarks/iq-foundry-classify.html',
+    rows: [
+      ['resnet50', 'FP32', '0.7633', '0.7633', '+0.00%', '7.234', '102.2'],
+      ['resnet50', 'INT8', '0.7633', '0.7700', '+0.87%', '2.702', '26.3']
+    ]
+  }
+};
+const FOUNDRY_ROWS = FOUNDRY_TASKS.detect.rows;
+// headline for a task, computed from its own table (INT8 vs FP32 of each model)
+function foundryTitle(T) {
+  const names = []; T.rows.forEach((r) => { if (names.indexOf(r[0]) < 0) names.push(r[0]); });
+  const pair = (n) => ({ f: T.rows.filter((r) => r[0] === n && r[1] === 'FP32')[0], i: T.rows.filter((r) => r[0] === n && r[1] === 'INT8')[0] });
+  const size = names.map((n) => { const p = pair(n); return parseFloat(p.f[6]) / parseFloat(p.i[6]); });
+  const fast = names.map((n) => { const p = pair(n); return (1 - parseFloat(p.i[5]) / parseFloat(p.f[5])) * 100; });
+  const dacc = names.map((n) => parseFloat(pair(n).i[4]));
+  const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  const sizeTxt = names.length > 1 ? 'about ' + (Math.round(avg(size) * 2) / 2).toFixed(1) + '×' : size[0].toFixed(1) + '×';
+  const fastTxt = names.length > 1 ? Math.round(Math.min.apply(null, fast)) + '–' + Math.round(Math.max.apply(null, fast)) + '%' : Math.round(fast[0]) + '%';
+  const worse = dacc.every((d) => d < 0);
+  let accTxt;
+  if (worse) { const m = dacc.map(Math.abs); accTxt = 'for ' + (names.length > 1 ? 'an ' + Math.round(Math.min.apply(null, m)) + '–' + Math.round(Math.max.apply(null, m)) + '%' : 'a ' + m[0].toFixed(1) + '%') + ' ' + T.metric + ' drop'; }
+  else accTxt = 'and ' + T.metric + ' accuracy is ' + Math.abs(dacc[0]).toFixed(1) + '% ' + (dacc[0] >= 0 ? 'higher' : 'lower');
+  return 'INT8 makes ' + T.subject + ' ' + sizeTxt + ' smaller and ' + fastTxt + ' faster' + (worse ? ', ' : ', ') + accTxt + '.';
+}
 
 // Multi-stream Scaling report: highest tested channel count that still holds ~30 FPS, and the next step tested.
 const LIMITS = [
@@ -673,7 +722,7 @@ const REPORTS = [
 ];
 
 class Component extends DCLogic {
-  state = { theme: IQ_THEME.saved.theme, pal: IQ_THEME.saved.pal, palOpen: false, prog: 0, sideOpen: false, navOpen: false, metric: 'fps', plat: 'q911' };
+  state = { theme: IQ_THEME.saved.theme, pal: IQ_THEME.saved.pal, palOpen: false, prog: 0, sideOpen: false, navOpen: false, metric: 'fps', plat: 'q911', task: 'detect' };
 
   componentDidMount() {
     IQ_THEME.apply(this.state.theme || this.props.theme || 'dark');
@@ -693,6 +742,7 @@ class Component extends DCLogic {
     const { t, pal } = IQ_THEME.resolve(name, this.state.pal);
     const metric = this.state.metric;
     const P = PLATFORMS[this.state.plat] || PLATFORMS.q911;
+    const FT = FOUNDRY_TASKS[this.state.task] || FOUNDRY_TASKS.detect;
     const M = P.metrics[metric];
     const pc = (v, max) => Math.max(2, Math.min(100, Math.round(v / max * 100)));
     const ratios = PERC.map((p) => p.q / p.n);
@@ -708,19 +758,29 @@ class Component extends DCLogic {
       })),
       platTitle: P.title, platDesc: P.desc, usName: P.usName, themName: P.themName,
       limitRows: LIMITS,
+      taskTabs: Object.keys(FOUNDRY_TASKS).map((k) => ({
+        name: FOUNDRY_TASKS[k].btn, pick: () => this.setState({ task: k }),
+        bg: this.state.task === k ? 'color-mix(in srgb, var(--acBg) 16%, transparent)' : 'transparent',
+        fg: this.state.task === k ? 'var(--ac)' : t.fgMuted,
+        bd: this.state.task === k ? 'color-mix(in srgb, var(--ac) 45%, transparent)' : t.line
+      })),
+      taskTitle: foundryTitle(FT),
+      taskDesc: 'iQ-Foundry conversions on EXMP-Q911, LiteRT runtime, ' + FT.btn.toLowerCase() + ' task. The report also covers ONNX Runtime and W8A16.',
+      foundryHref: FT.href,
       fcharts: [
         { title: 'Model size', sub: 'MB · lower is better', idx: 6, unit: ' MB' },
         { title: 'Inference latency', sub: 'ms · lower is better', idx: 5, unit: ' ms' },
-        { title: 'Accuracy (converted mAP@0.5)', sub: 'higher is better', idx: 3, unit: '' }
+        { title: FT.accTitle, sub: 'higher is better', idx: 3, unit: '' }
       ].map((ch) => {
+        const rows = FT.rows;
         const val = (r) => parseFloat(r[ch.idx]);
-        const names = ['yolov26n', 'yolov11n', 'yolov10n'];
-        const max = Math.max.apply(null, FOUNDRY_ROWS.map(val));
+        const names = []; rows.forEach((r) => { if (names.indexOf(r[0]) < 0) names.push(r[0]); });
+        const max = Math.max.apply(null, rows.map(val));
         return {
           title: ch.title, sub: ch.sub,
           models: names.map((n) => {
-            const f = FOUNDRY_ROWS.filter((r) => r[0] === n && r[1] === 'FP32')[0];
-            const i = FOUNDRY_ROWS.filter((r) => r[0] === n && r[1] === 'INT8')[0];
+            const f = rows.filter((r) => r[0] === n && r[1] === 'FP32')[0];
+            const i = rows.filter((r) => r[0] === n && r[1] === 'INT8')[0];
             return { name: n, a: f[ch.idx] + ch.unit, b: i[ch.idx] + ch.unit, aW: pc(val(f), max) + '%', bW: pc(val(i), max) + '%' };
           })
         };
@@ -754,7 +814,7 @@ class Component extends DCLogic {
       streampipeHref: P.href,
       perceptionHref: 'docs/benchmarks/perception.html',
       scalingHref: 'docs/benchmarks/multistream-scaling.html',
-      foundryHref: 'docs/benchmarks/iq-foundry-models.html'
+      allFoundryHref: 'docs/benchmarks/iq-foundry-models.html'
     });
   }
 }
