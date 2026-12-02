@@ -214,6 +214,30 @@
   .bmd-plat { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; }
   .bmd-platbtn { padding:9px 18px; border-radius:999px; cursor:pointer; font-size:13.5px; font-weight:600; transition:background .25s ease, color .25s ease, border-color .25s ease; user-select:none; }
   .bmd-platbtn:hover { border-color:var(--ac) !important; color:var(--ac) !important; }
+  /* phones: section 01 flattens into one column so the platform filter (.bmd-plat) sits above the metric tabs */
+  @media (max-width: 900px) {
+    #compare.bmd-sec { display:flex; flex-direction:column; gap:13px; padding:44px 24px 52px; overflow-x:clip; }
+    #compare .bmd-rail, #compare .bmd-content { display:contents; }
+    #compare .bmd-rail > *, #compare .bmd-content > * { min-width:0; max-width:100%; box-sizing:border-box; }
+    #compare .bmd-label { order:1; }
+    #compare .bmd-h2 { order:2; }
+    #compare .bmd-rp { order:3; }
+    #compare .bmd-plat { order:4; margin-bottom:0; }
+    #compare .bmd-metrics { order:5; margin-top:0; }
+    #compare .bmd-facts { order:6; }
+    #compare .bmd-chart { order:7; }
+    #compare .bmd-method { order:8; }
+  }
+  @media (max-width: 700px) {
+    #compare.bmd-sec { padding:36px 18px 96px; gap:12px; }
+    /* one control strip: platform pills and metric tabs share a horizontal, swipeable row */
+    #compare .bmd-plat, #compare .bmd-metrics { flex-direction:row; flex-wrap:nowrap; overflow-x:auto; gap:8px; margin:0; padding:2px 0 4px; scrollbar-width:none; }
+    #compare .bmd-plat::-webkit-scrollbar, #compare .bmd-metrics::-webkit-scrollbar { display:none; }
+    #compare .bmd-platbtn, #compare .bmd-metric { flex:none; white-space:nowrap; padding:8px 14px; font-size:12px; }
+    #compare .bmd-facts { margin-bottom:0; }
+    #compare .bmd-chart { padding:16px 12px 12px; }
+    #compare .bmd-method { padding-top:4px; }
+  }
 </style>
 </helmet>
 

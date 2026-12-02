@@ -121,6 +121,9 @@
   @media (max-width: 700px) {
     .arch-hero__bg { left:-18px; right:-18px; }
     .arch-wrap { padding:24px 18px 70px; }
+    /* keep the hero glow (drifts + bleeds past the edges) and wide rows from widening the whole page */
+    .arch-hero, .arch-wrap { overflow-x:clip; }
+    .arch-tr > *, .arch-ver__c > * { min-width:0; overflow-wrap:anywhere; }
     .arch-band { grid-template-columns:1fr; gap:8px; }
     .arch-band:not(:last-child)::after, .arch-band:not(:last-child)::before { left:26px; }
     .arch-band:not(:last-child)::before { left:24px; }
