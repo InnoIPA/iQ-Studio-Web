@@ -36,7 +36,7 @@ Pick your product and what you want to do — boot a board, verify peripherals, 
 
 ## Docs
 
-The documentation hub, in six sections: **Starting Guides**, **Applications**, **SDKs**, **Model Deploy**, **Benchmarks** and **AVL**.
+The documentation hub, in six sections: **Starting Guides**, **Demos**, **SDKs**, **Model Deploy**, **Benchmarks** and **AVL**.
 
 ![Docs](assets/screenshots/docs.png)
 
