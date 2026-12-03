@@ -8,11 +8,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IQ-9075: Perception AI Benchmark · iQ-Studio Docs</title>
 <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon.svg">
-<meta name="description" content="NPU vs GPU perception benchmark between IQ-9075 EVK and NVIDIA AGX Orin.">
+<meta name="description" content="NPU vs GPU perception benchmark between EXMP-Q911 and NVIDIA Jetson AGX Orin.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="iQ-Studio">
 <meta property="og:title" content="IQ-9075: Perception AI Benchmark · iQ-Studio Docs">
-<meta property="og:description" content="NPU vs GPU perception benchmark between IQ-9075 EVK and NVIDIA AGX Orin.">
+<meta property="og:description" content="NPU vs GPU perception benchmark between EXMP-Q911 and NVIDIA Jetson AGX Orin.">
 <meta property="og:url" content="https://iqstudio.innodisk.com/docs/benchmarks/perception.html">
 <meta property="og:image" content="https://iqstudio.innodisk.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -215,8 +215,8 @@
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.08em; transition:color 1s ease; color:{{ fgMuted }}">
         <a href="../index.html">Docs</a><span>/</span><span>Benchmarks</span><span>/</span><span style="transition:color 1s ease; color:{{ fg }}">IQ-9075: Perception AI Benchmark</span>
       </div>
-      <h1 style="margin:22px 0 0; font-size:38px; line-height:1.15; font-weight:700; letter-spacing:-.03em">Perception AI benchmark between IQ-9075 EVK and NVIDIA AGX Orin</h1>
-      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px"><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">Benchmark</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">Perception</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">NPU vs GPU</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">IQ-9075 EVK</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">AGX Orin</span></div>
+      <h1 style="margin:22px 0 0; font-size:38px; line-height:1.15; font-weight:700; letter-spacing:-.03em">Perception AI benchmark between EXMP-Q911 and NVIDIA Jetson AGX Orin</h1>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px"><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">Benchmark</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">Perception</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">NPU vs GPU</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">EXMP-Q911</span><span style="padding:5px 13px; border-radius:999px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.08em; background:color-mix(in srgb, var(--acBg) 14%, transparent); color:var(--ac)">AGX Orin</span></div>
       <p style="margin:18px 0 0; font-size:17px; line-height:1.8; transition:color 1s ease; color:{{ fgMuted }}">We conducted a benchmark comparison between two AI computing platforms with similar specifications, evaluating an NPU-based system and a GPU-based system. This benchmark aims to provide a reference for users who prioritize power efficiency and inference performance.</p>
 
       <h2 id="platforms-information" style="margin:44px 0 0; font-size:26px; font-weight:600; letter-spacing:-.02em; padding-top:22px; transition:border-color 1s ease; border-top:1px solid {{ line }}">Platforms Information</h2>
@@ -261,7 +261,7 @@
           </div></div></li>
       </ol>
 
-      <h3 id="nvidia-agx-orin-tensorrt" style="margin:30px 0 0; font-size:18px; font-weight:600; letter-spacing:-.01em">NVIDIA AGX Orin (TensorRT):</h3>
+      <h3 id="nvidia-jetson-agx-orin-tensorrt" style="margin:30px 0 0; font-size:18px; font-weight:600; letter-spacing:-.01em">NVIDIA Jetson AGX Orin (TensorRT):</h3>
       <ol style="list-style:none; margin:16px 0 0; padding:0; display:flex; flex-direction:column; gap:20px; font-size:15.5px; line-height:1.7; transition:color 1s ease; color:{{ fgMuted }}">
         <li style="display:flex; gap:12px; align-items:flex-start"><span style="flex:none; width:20px; height:20px; margin-top:1px; display:inline-flex; align-items:center; justify-content:center; border-radius:6px; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; background:color-mix(in srgb, var(--ac) 20%, transparent); box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--ac) 45%, transparent); color:var(--ac)">1</span><div style="flex:1; min-width:0">Get the float32 ONNX model from the official repository or Qualcomm AI Hub.      <div style="margin-top:14px; overflow-x:auto; border-radius:12px; transition:border-color 1s ease; border:1px solid {{ line }}">
         <table style="width:100%; border-collapse:collapse; font-size:13.5px">
@@ -346,7 +346,7 @@ const TOC = [
   ['Conclusion', '#conclusion', 0],
   ['How to Deploy and Use', '#how-to-deploy-and-use', 0],
   ['EXMP-Q911 (QNN)', '#exmp-q911-qnn', 1],
-  ['NVIDIA AGX Orin (TensorRT)', '#nvidia-agx-orin-tensorrt', 1]
+  ['NVIDIA Jetson AGX Orin (TensorRT)', '#nvidia-jetson-agx-orin-tensorrt', 1]
 ];
 
 class Component extends DCLogic {
