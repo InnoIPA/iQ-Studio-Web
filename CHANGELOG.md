@@ -4,6 +4,11 @@ All notable changes to the iQ-Studio website and documentation (`iQ-Studio-Web`)
 
 The site mirrors the main [iQ-Studio](https://github.com/InnoIPA/iQ-Studio) repository, whose release history (v0.0.1 – v0.0.13) lives there.
 
+## [1.0.1] - 2026-12-07
+
+### Added
+- Second Google Tag Manager container (GTM-PLSGX648) on all pages, alongside the existing one
+
 ## [1.0.0] - 2026-12-03
 
 First public release of the iQ-Studio website and documentation.
