@@ -68,6 +68,7 @@ a.fam-ttl[target]::after { content: "↗" }
 .fam-dsc { margin-top: 0; font-size: 11.5px; line-height: 1.6; color: var(--core-fg-muted) }
 .fam-tags { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end }
 .fam-tag { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: var(--core-fg-muted) }
+.fam-also { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: var(--qc); border: 1px solid var(--qc); background: var(--qc-bg); border-radius: 999px; padding: 1px 8px }
 
 /* groups of tiles inside a block */
 .fam-secs { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px }

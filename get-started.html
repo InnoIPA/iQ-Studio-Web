@@ -64,10 +64,6 @@
     .gs-intent > span:nth-of-type(3) { margin-top:0 !important; font-size:10.5px !important; }
     .gs-grid3 { gap:10px !important; margin-left:0 !important; }
   }
-  @media (max-width: 700px) {
-    .gs-footer { flex-wrap: wrap !important; padding: 28px 18px !important; gap: 14px 20px !important; }
-    .gs-footlinks { margin-left: 0 !important; flex-wrap: wrap !important; gap: 10px 18px !important; }
-  }
 </style>
 </helmet>
 
@@ -108,7 +104,7 @@
         <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
       <div class="iq-sub"><a href="benchmarks.html#compare"><b>Different platforms</b><span>Same test, boards side by side</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="benchmarks.html#compare-q911"><b>IQ-9075 vs Jetson AGX Orin</b></a><a href="benchmarks.html#compare-q8275"><b>IQ-8275 vs Jetson Orin NX</b></a></div></div></div>
-      <a href="benchmarks.html#more"><b>Different models</b><span>Six AI models compared</span></a>
+      <a href="benchmarks.html#more"><b>Different models</b><span>AI models compared</span></a>
       <a href="benchmarks.html#limits"><b>Multi-stream</b><span>How many streams one board runs</span></a>
       <a href="benchmarks.html#choose"><b>iQ-Foundry models</b><span>What INT8 gains and costs</span></a>
         </div></div>
@@ -116,9 +112,8 @@
       <div class="iq-dd">
         <a class="iq-nav__link" href="architecture.html">Architecture</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
-      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Seven layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
+      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
       <a href="architecture.html#bsp-qli"><b>BSP &amp; QLI releases</b><span>Kernel, Yocto and QLI versions</span></a>
-      <a href="architecture.html#repos"><b>Related repositories</b><span>One repository per layer</span></a>
         </div></div>
       </div>
       <div class="iq-dd">
@@ -247,12 +242,19 @@
         </sc-if>
         <div style="display:flex; flex-direction:column">
           <sc-for list="{{ catPages }}" as="pg" hint-placeholder-count="3">
-            <a class="gs-pgrow" href="{{ pg.href }}" style="display:flex; align-items:center; gap:14px; padding:15px 6px; transition:border-color 1s ease; border-bottom:1px solid {{ line }}; color:inherit">
+           <div style="transition:border-color 1s ease; border-bottom:1px solid {{ line }}">
+            <a class="gs-pgrow" href="{{ pg.href }}" style="display:flex; align-items:center; gap:14px; padding:15px 6px; color:inherit">
               <span style="width:6px; height:6px; border-radius:50%; background:var(--ac); flex:none"></span>
               <span style="font-size:14.5px; font-weight:600">{{ pg.name }}</span>
               <span style="font-size:12.5px; transition:color 1s ease; color:{{ fgMuted }}">{{ pg.desc }}</span>
               <span style="margin-left:auto; color:var(--ac)">→</span>
             </a>
+            <div style="display:{{ pg.subShow }}; flex-wrap:wrap; align-items:center; gap:8px; padding:0 6px 15px 26px">
+              <sc-for list="{{ pg.subs }}" as="sb">
+                <a class="iq-chip" href="{{ sb.href }}" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; padding:4px 11px; border:1px solid {{ line }}; color:var(--ac)">{{ sb.name }}</a>
+              </sc-for>
+            </div>
+           </div>
           </sc-for>
         </div>
       </div>
@@ -277,12 +279,14 @@
     </div>
   </div>
 
-  <footer class="gs-footer" style="display:flex; align-items:center; gap:36px; padding:40px 56px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; transition:border-color 1s ease, color 1s ease; border-top:1px solid {{ line }}; color:{{ fgMuted }}">
-    <span>© 2026 Innodisk Corporation · iQ-Studio</span>
-    <div class="gs-footlinks" style="display:flex; gap:22px; margin-left:auto">
-      <a href="index.html" style="letter-spacing:.1em">Home</a><a href="get-started.html" style="letter-spacing:.1em">Get Started</a><a href="docs/index.html" style="letter-spacing:.1em">Docs</a><a href="product.html" style="letter-spacing:.1em">Product</a><a href="benchmarks.html" style="letter-spacing:.1em">Benchmarks</a><a href="architecture.html" style="letter-spacing:.1em">Architecture</a><a href="in-the-news.html" style="letter-spacing:.1em">In the News</a><a href="about.html" style="letter-spacing:.1em">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener" style="letter-spacing:.1em">GitHub</a>
+  <!-- @shared:footer -->
+  <footer class="iq-footer">
+    <span>© 2026 Innodisk Corporation · iQ-Studio · v1.0.2</span>
+    <div class="iq-footer__links">
+      <a href="index.html">Home</a><a href="get-started.html">Get Started</a><a href="docs/index.html">Docs</a><a href="product.html">Product</a><a href="benchmarks.html">Benchmarks</a><a href="architecture.html">Architecture</a><a href="in-the-news.html">In the News</a><a href="about.html">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub</a>
     </div>
   </footer>
+  <!-- @end:footer -->
 </div>
 
 </x-dc>
@@ -328,6 +332,7 @@ const INTENTS = [
     cat: 'Demos', intro: 'Ready-to-run demos & reference apps.',
     pages: [
       { name: 'iQS-VLM', desc: 'Vision-language inference on a live camera', href: 'docs/applications/iqs-vlm.html' },
+      { name: 'iQS-QVADK', desc: 'PPE and defect detection on video', href: 'docs/applications/iqs-qvadk.html' },
       { name: 'iQS-Streampipe', desc: 'Multi-stream GStreamer + OpenCV pipeline', href: 'docs/applications/iqs-streampipe.html' },
       { name: 'YOLOv10n INT8 Inference', desc: 'Quantized object detection on the NPU', href: 'docs/applications/yolov10n.html' }
     ] },
@@ -345,24 +350,31 @@ const INTENTS = [
     pages: [
       { name: 'SDK · GenieX', desc: 'Run your own LLM/VLM on the NPU', href: 'docs/sdks/geniex.html' },
       { name: 'SDK · iQS-VLM Open WebUI', desc: 'Web front-end for the VLM stack', href: 'docs/sdks/iqs-vlm-open-webui.html' },
+      { name: 'SDK · iQS-QVADK', desc: 'Switch and run the QVADK applications', href: 'docs/sdks/iqs-qvadk.html' },
       { name: 'SDK · iQS-Streampipe', desc: 'Build custom multi-stream pipelines', href: 'docs/sdks/iqs-streampipe.html' }
     ] },
   { id: 'eval', name: 'Evaluate performance data', desc: 'Review measured performance on real workloads.',
     icon: IC('<g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 40h30"></path><rect x="11" y="26" width="6.5" height="10" rx="2"></rect><rect x="20.5" y="18" width="6.5" height="18" rx="2" stroke="currentColor" stroke-opacity=".55"></rect><rect x="30" y="10" width="6.5" height="26" rx="2"></rect></g>'),
     cat: 'Benchmarks', intro: 'Reproducible performance tests for multi-stream inference and AI models, grouped by platform (IQ-9075 and IQ-8275).',
     pages: [
-      { name: 'Benchmark · Multi-stream', desc: '9-channel throughput & efficiency', href: 'docs/benchmarks/multi-stream.html' },
-      { name: 'Benchmark · Multi-stream Scaling', desc: 'Scaling at 720p, 1080p, 2K and 4K', href: 'docs/benchmarks/multistream-scaling.html' },
-      { name: 'Benchmark · Perception', desc: 'Perception pipeline latency', href: 'docs/benchmarks/perception.html' },
-      { name: 'Benchmark · iQ-Foundry Models', desc: 'Accuracy, size and latency', href: 'docs/benchmarks/iq-foundry-models.html' },
-      { name: 'Benchmark · IQ-8275 Multi-stream', desc: 'Scaling at 720p to 4K vs Jetson Orin NX', href: 'docs/benchmarks/iq-8275-streampipe.html' }
+      { name: 'iQS-Streampipe Multi-stream Inference', desc: 'IQ-9075 · Throughput and efficiency from 1 to 16 channels', href: 'docs/benchmarks/multi-stream.html' },
+      { name: 'iQS-QVADK Multi-stream Scaling', desc: 'IQ-9075 · Scaling at 720p, 1080p, 2K and 4K', href: 'docs/benchmarks/multistream-scaling.html' },
+      { name: 'Perception AI Benchmark', desc: 'IQ-9075 · Perception pipeline latency', href: 'docs/benchmarks/perception.html' },
+      { name: 'iQ-Foundry Model Benchmark', desc: 'IQ-9075 · Accuracy, size and latency', href: 'docs/benchmarks/iq-foundry-models.html',
+        subs: [
+          { name: 'Detection', href: 'docs/benchmarks/iq-foundry-detect.html' },
+          { name: 'Pose', href: 'docs/benchmarks/iq-foundry-pose.html' },
+          { name: 'Segmentation', href: 'docs/benchmarks/iq-foundry-segment.html' },
+          { name: 'Classification', href: 'docs/benchmarks/iq-foundry-classify.html' }
+        ] },
+      { name: 'iQS-Streampipe Multi-stream Inference', desc: 'IQ-8275 · Scaling at 720p to 4K vs Jetson Orin NX', href: 'docs/benchmarks/iq-8275-streampipe.html' }
     ] }
 ];
 
 const REPOS = [
   { name: 'InnoIPA/meta-iQ__manifest', desc: 'Yocto-based BSP baseline for the platform.', glyph: 'BSP', href: 'https://github.com/InnoIPA/meta-iQ__manifest' },
   { name: 'InnoIPA/iQ-Cam__manifest', desc: 'Camera driver patches consumed by the AVL tutorials.', glyph: 'CAM', href: 'https://github.com/InnoIPA/iQ-Cam__manifest' },
-  { name: 'InnoIPA/iQ-ubuntu__manifest', desc: 'Reference for Innodisk-provided Ubuntu image versions.', glyph: 'OS', href: 'https://github.com/InnoIPA/iQ-ubuntu__manifest' },
+  { name: 'InnoIPA/meta-iQ__manifest/recipes-ubuntu', desc: 'Innodisk-provided Ubuntu image recipes.', glyph: 'OS', href: 'https://github.com/InnoIPA/meta-iQ__manifest/tree/main/recipes-ubuntu' },
   { name: 'InnoIPA/iQ-Foundry', desc: 'End-to-end model quantization and on-device validation for custom models.', glyph: 'MDL', href: 'https://github.com/InnoIPA/iQ-Foundry' }
 ];
 
@@ -425,7 +437,7 @@ class Component extends DCLogic {
         pick: () => { this.setState({ intent: i.id }); this._revealPanel(); }
       })),
       hasIntent: !!cur,
-      catTitle: cur ? cur.cat : '', catIntro: cur ? cur.intro : '', catPages: cur ? cur.pages : [],
+      catTitle: cur ? cur.cat : '', catIntro: cur ? cur.intro : '', catPages: cur ? cur.pages.map((pg) => Object.assign({}, pg, { subs: pg.subs || [], subShow: pg.subs && pg.subs.length ? 'flex' : 'none' })) : [],
       hasCatRepo: !!(cur && cur.repo != null),
       catRepoName: cur && cur.repo != null ? REPOS[cur.repo].name : '',
       catRepoDesc: cur && cur.repo != null ? REPOS[cur.repo].desc : '',

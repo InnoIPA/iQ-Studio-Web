@@ -42,8 +42,7 @@
   .news-grad { background:linear-gradient(100deg, var(--ac), var(--acSoft) 55%, var(--ac)); background-size:200% 100%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; animation:newsSheen 7s linear infinite; }
   @keyframes newsSheen { to { background-position:-200% 0; } }
   .news-chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
-  .news-chip { display:inline-flex; align-items:center; gap:8px; padding:9px 16px; border-radius:999px; font-size:13.5px; font-weight:600; text-decoration:none; transition:border-color .25s ease, transform .25s ease, color .25s ease; }
-  .news-chip:hover { border-color:var(--ac) !important; color:var(--ac) !important; transform:translateY(-1px); }
+  .news-chip { gap:8px; padding:9px 16px; font-size:13.5px; font-weight:600; }
   .news-sec { margin-top:56px; scroll-margin-top:96px; }
   .news-h2 { position:relative; margin:0; padding-top:24px; font-size:28px; font-weight:650; letter-spacing:-.025em; transition:border-color 1s ease; }
   .news-h2::before { content:""; position:absolute; left:0; top:-2px; width:64px; height:3px; border-radius:3px; background:linear-gradient(90deg, var(--ac), transparent); }
@@ -103,7 +102,7 @@
         <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
       <div class="iq-sub"><a href="benchmarks.html#compare"><b>Different platforms</b><span>Same test, boards side by side</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="benchmarks.html#compare-q911"><b>IQ-9075 vs Jetson AGX Orin</b></a><a href="benchmarks.html#compare-q8275"><b>IQ-8275 vs Jetson Orin NX</b></a></div></div></div>
-      <a href="benchmarks.html#more"><b>Different models</b><span>Six AI models compared</span></a>
+      <a href="benchmarks.html#more"><b>Different models</b><span>AI models compared</span></a>
       <a href="benchmarks.html#limits"><b>Multi-stream</b><span>How many streams one board runs</span></a>
       <a href="benchmarks.html#choose"><b>iQ-Foundry models</b><span>What INT8 gains and costs</span></a>
         </div></div>
@@ -111,9 +110,8 @@
       <div class="iq-dd">
         <a class="iq-nav__link" href="architecture.html">Architecture</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
-      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Seven layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
+      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
       <a href="architecture.html#bsp-qli"><b>BSP &amp; QLI releases</b><span>Kernel, Yocto and QLI versions</span></a>
-      <a href="architecture.html#repos"><b>Related repositories</b><span>One repository per layer</span></a>
         </div></div>
       </div>
       <div class="iq-dd">
@@ -210,7 +208,7 @@
 
     <nav class="news-chips" aria-label="Sections">
       <sc-for list="{{ sections }}" as="s" hint-placeholder-count="3">
-        <a class="news-chip" href="{{ s.anchor }}" style="border:1px solid {{ line }}; background:{{ panelBg }}; color:{{ fgMuted }}">{{ s.chip }}</a>
+        <a class="iq-chip news-chip" href="{{ s.anchor }}" style="border:1px solid {{ line }}; background:{{ panelBg }}; color:{{ fgMuted }}">{{ s.chip }}</a>
       </sc-for>
     </nav>
 
@@ -245,7 +243,7 @@
 
   <!-- @shared:footer -->
   <footer class="iq-footer">
-    <span>© 2026 Innodisk Corporation · iQ-Studio</span>
+    <span>© 2026 Innodisk Corporation · iQ-Studio · v1.0.2</span>
     <div class="iq-footer__links">
       <a href="index.html">Home</a><a href="get-started.html">Get Started</a><a href="docs/index.html">Docs</a><a href="product.html">Product</a><a href="benchmarks.html">Benchmarks</a><a href="architecture.html">Architecture</a><a href="in-the-news.html">In the News</a><a href="about.html">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub</a>
     </div>

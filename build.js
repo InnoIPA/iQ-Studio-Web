@@ -81,14 +81,16 @@ function familyHtml(F) {
   const ext = (h) => (/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : '');
 
   const tile = (e, card) => {
-    const cls = ['fam-tile', planned(e) ? 'plan' : '', card.provider === 'qualcomm' ? 'ext' : '', e.badge === 'live' ? 'live' : ''].filter(Boolean).join(' ');
+    const cls = ['fam-tile', planned(e) ? 'plan' : '', card.provider === 'qualcomm' || e.also === 'qualcomm' ? 'ext' : '', e.badge === 'live' ? 'live' : ''].filter(Boolean).join(' ');
     return e.href ? `<a class="${cls}" href="${e.href}"${ext(e.href)}>${esc(e.name)}</a>` : `<span class="${cls}">${esc(e.name)}</span>`;
   };
 
   const card = (e) => {
     const cls = ['fam-blk', e.accent ? 'entry' : '', planned(e) ? 'plan' : '', e.provider === 'qualcomm' ? 'ext' : '', e.layout === 'inline' ? 'inline' : ''].filter(Boolean).join(' ');
     const ttl = e.href ? `<a class="fam-ttl" href="${e.href}"${ext(e.href)}>${esc(e.name)}</a>` : `<span class="fam-ttl">${esc(e.name)}</span>`;
-    const tags = e.tags && e.tags.length ? `<div class="fam-tags">${e.tags.map((t) => `<span class="fam-tag">${esc(t)}</span>`).join('')}</div>` : '';
+    const tagList = (e.tags || []).map((t) => `<span class="fam-tag">${esc(t)}</span>`);
+    if (e.also === 'qualcomm') tagList.push('<span class="fam-also">+ QCOM</span>');
+    const tags = tagList.length ? `<div class="fam-tags">${tagList.join('')}</div>` : '';
     const groups = new Map();
     kids(e).forEach((c) => { const g = c.group || ''; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(c); });
     let h = `<div class="${cls}" style="flex:${e.flex || 1} 1 220px">\n`;

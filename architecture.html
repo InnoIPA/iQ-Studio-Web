@@ -174,7 +174,7 @@
         <a class="iq-nav__link" href="benchmarks.html">Benchmarks</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
       <div class="iq-sub"><a href="benchmarks.html#compare"><b>Different platforms</b><span>Same test, boards side by side</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="benchmarks.html#compare-q911"><b>IQ-9075 vs Jetson AGX Orin</b></a><a href="benchmarks.html#compare-q8275"><b>IQ-8275 vs Jetson Orin NX</b></a></div></div></div>
-      <a href="benchmarks.html#more"><b>Different models</b><span>Six AI models compared</span></a>
+      <a href="benchmarks.html#more"><b>Different models</b><span>AI models compared</span></a>
       <a href="benchmarks.html#limits"><b>Multi-stream</b><span>How many streams one board runs</span></a>
       <a href="benchmarks.html#choose"><b>iQ-Foundry models</b><span>What INT8 gains and costs</span></a>
         </div></div>
@@ -182,9 +182,8 @@
       <div class="iq-dd">
         <a class="iq-nav__link--current" href="architecture.html" aria-current="page">Architecture</a>
         <div class="iq-dd__menu"><div class="iq-dd__panel">
-      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Seven layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
+      <div class="iq-sub"><a href="architecture.html#stack"><b>Software stack</b><span>Layers, top to bottom</span><i aria-hidden="true">›</i></a><div class="iq-sub__menu"><div class="iq-dd__panel"><a href="architecture.html#layer-entry"><b>Developer Ecosystem</b></a><a href="architecture.html#layer-poc"><b>Demos</b></a><a href="architecture.html#layer-tools"><b>Development Tools</b></a><a href="architecture.html#layer-sdks"><b>SDKs</b></a><a href="architecture.html#layer-platform"><b>Platform Software</b></a><a href="architecture.html#layer-system"><b>Operating System</b></a><a href="architecture.html#layer-hardware"><b>Hardware</b></a></div></div></div>
       <a href="architecture.html#bsp-qli"><b>BSP &amp; QLI releases</b><span>Kernel, Yocto and QLI versions</span></a>
-      <a href="architecture.html#repos"><b>Related repositories</b><span>One repository per layer</span></a>
         </div></div>
       </div>
       <div class="iq-dd">
@@ -337,7 +336,7 @@
           </ul>
           <div style="display:flex; flex-direction:column; gap:8px; margin-top:6px">
             <sc-for list="{{ d.links }}" as="l" hint-placeholder-count="2">
-              <a class="arch-link" href="{{ l.href }}" target="{{ l.target }}" rel="{{ l.rel }}" style="border:1px solid {{ line }}"><span style="display:flex; align-items:center; gap:8px; min-width:0; flex:1"><span style="flex:1; min-width:0; overflow-wrap:anywhere">{{ l.label }}</span><span class="arch-chip" style="display:{{ l.tagShow }}; flex-shrink:0; white-space:nowrap; padding:2px 8px; border:1px solid var(--acSoft); color:var(--acSoft)">{{ l.tag }}</span></span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+              <a class="arch-link" href="{{ l.href }}" target="{{ l.target }}" rel="{{ l.rel }}" style="border:1px solid {{ line }}"><span style="display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; min-width:0; flex:1"><span style="flex:1 1 auto; min-width:0; overflow-wrap:anywhere">{{ l.label }}</span><span class="arch-chip" style="display:{{ l.tagShow }}; flex-shrink:0; white-space:nowrap; padding:2px 8px; border:1px solid var(--acSoft); color:var(--acSoft)">{{ l.tag }}</span></span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
             </sc-for>
           </div>
         </div>
@@ -381,20 +380,6 @@
       <a class="arch-link arch-link--inline" href="https://www.qualcomm.com/developer/software/qualcomm-linux" style="border:1px solid {{ line }}"><span>View the Qualcomm Linux roadmap</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
     </section>
 
-    <!-- ── related repos ── -->
-    <section id="repos" class="arch-sec">
-      <h2 class="arch-h2" style="border-top:1px solid {{ line }}">Related repositories</h2>
-      <p class="arch-lead" style="color:{{ fgMuted }}">Each sibling repository owns a specific layer of the platform stack.</p>
-      <div class="arch-cards">
-        <sc-for list="{{ repos }}" as="rp" hint-placeholder-count="4">
-          <a class="arch-card arch-card--link" href="{{ rp.href }}" style="border:1px solid {{ line }}; background:{{ panelBg }}" style-hover="transform:translateY(-2px); border-color:color-mix(in srgb, var(--acSoft) 60%, transparent)">
-            <b style="display:block; font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:500; letter-spacing:.01em; color:var(--ac)">{{ rp.name }}</b>
-            <span style="display:block; margin-top:8px; font-size:14.5px; line-height:1.6; color:{{ fgMuted }}">{{ rp.text }}</span>
-          </a>
-        </sc-for>
-      </div>
-    </section>
-
     <!-- ── CTA ── -->
     <section class="arch-cta" style="border:1px solid {{ line }}; background:color-mix(in srgb, var(--acBg) 9%, transparent)">
       <h2 style="margin:0; font-size:28px; line-height:1.2; font-weight:700; letter-spacing:-.025em">See the stack run.</h2>
@@ -408,7 +393,7 @@
 
   <!-- @shared:footer -->
   <footer class="iq-footer">
-    <span>© 2026 Innodisk Corporation · iQ-Studio</span>
+    <span>© 2026 Innodisk Corporation · iQ-Studio · v1.0.2</span>
     <div class="iq-footer__links">
       <a href="index.html">Home</a><a href="get-started.html">Get Started</a><a href="docs/index.html">Docs</a><a href="product.html">Product</a><a href="benchmarks.html">Benchmarks</a><a href="architecture.html">Architecture</a><a href="in-the-news.html">In the News</a><a href="about.html">About</a><a href="https://github.com/InnoIPA/iQ-Studio" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -468,13 +453,6 @@ const VERSION_FIELDS = [
   { field: 'PATCH', tracks: 'Patch level' }
 ];
 
-const REPOS = [
-  { name: 'InnoIPA/meta-iQ__manifest', text: 'Yocto-based BSP baseline for the platform.', href: GH + 'meta-iQ__manifest' },
-  { name: 'InnoIPA/iQ-Cam__manifest', text: 'Camera driver patches consumed by the AVL tutorials.', href: GH + 'iQ-Cam__manifest' },
-  { name: 'InnoIPA/iQ-ubuntu__manifest', text: 'Reference for Innodisk-provided Ubuntu image versions.', href: GH + 'iQ-ubuntu__manifest' },
-  { name: 'InnoIPA/iQ-Foundry', text: 'End-to-end model quantization and on-device validation for custom models.', href: GH + 'iQ-Foundry' }
-];
-
 class Component extends DCLogic {
   state = { theme: IQ_THEME.saved.theme, pal: IQ_THEME.saved.pal, palOpen: false, prog: 0, sideOpen: false, navOpen: false, sel: 'hub', inno: false, flip: false };
 
@@ -507,7 +485,7 @@ class Component extends DCLogic {
         const tone = qc ? QC : 'var(--ac)';
         return {
           name: it.name + (plan ? ' · soon' : ''), desc: b.desc, flex: b.flex, icon: b.icon,
-          badge: qc ? 'QCOM' : 'INNO', badgeFg: tone, badgeBg: mix(tone, 18),
+          badge: qc ? 'QCOM' : it.also === 'qualcomm' ? 'INNO + QCOM' : 'INNO', badgeFg: tone, badgeBg: mix(tone, 18),
           pick: pick(b.id), pressed: sel === b.id ? 'true' : 'false',
           bs: plan ? 'dashed' : 'solid',
           bd: on ? 'var(--ac)' : qc ? mix(QC, 55) : lit ? mix('var(--ac)', 55) : t.line,
@@ -542,7 +520,7 @@ class Component extends DCLogic {
     const curQc = cur.provider === 'qualcomm';
     const kindStyle = curQc ? [mix(QC, 16), QC] : [mix('var(--acBg)', 16), 'var(--ac)'];
     const d = {
-      name: cur.name, kind: curQc ? 'Qualcomm' : 'Innodisk',
+      name: cur.name, kind: curQc ? 'Qualcomm' : cur.also === 'qualcomm' ? 'Innodisk + Qualcomm' : 'Innodisk',
       summary: D.summary || (par ? cur.name + ' is part of ' + par.name + (cur.group ? ' (' + cur.group.toLowerCase() + ')' : '') + '.' : cur.name + '.'),
       points: D.points || [],
       links: ((D.links && D.links.length) ? D.links : (PD.links || [])).map((l) => Object.assign({}, l, { tag: l.tag || '', tagShow: l.tag ? 'inline-block' : 'none', target: /^#/.test(l.href) ? '_self' : '_blank', rel: /^#/.test(l.href) ? '' : 'noopener' })),
@@ -562,7 +540,7 @@ class Component extends DCLogic {
       innoBg: inno ? 'color-mix(in srgb, var(--acBg) 12%, transparent)' : 'transparent',
       innoTrack: inno ? 'var(--acBg)' : 'color-mix(in srgb, ' + t.fg + ' 22%, transparent)',
       innoKnob: inno ? 'translateX(13px)' : 'translateX(0)',
-      releases: RELEASES, versionFields: VERSION_FIELDS, repos: REPOS
+      releases: RELEASES, versionFields: VERSION_FIELDS
     });
   }
 }
